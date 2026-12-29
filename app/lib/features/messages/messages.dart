@@ -1,0 +1,12 @@
+export 'models/user_message.dart';
+export 'models/conversation.dart';
+export 'models/pagination_info.dart';
+export 'services/socket_service.dart';
+export 'services/message_service.dart';
+export 'presentation/pages/conversations_page.dart';
+export 'presentation/pages/chat_page.dart';
+export 'presentation/widgets/conversation_item.dart';
+export 'presentation/widgets/message_item.dart';
+export 'presentation/widgets/typing_indicator.dart';
+export 'presentation/widgets/empty_conversations_widget.dart';
+export 'presentation/widgets/search_user_dialog.dart';

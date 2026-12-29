@@ -1,0 +1,3500 @@
+{
+  "@@locale": "en",
+  "appTitle": "Cash Flow Management",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome message"
+  },
+  "dashboard": "Dashboard",
+  "@dashboard": {
+    "description": "Dashboard screen title"
+  },
+  "income": "Income",
+  "@income": {
+    "description": "Income label"
+  },
+  "expense": "Expense",
+  "@expense": {
+    "description": "Expense label"
+  },
+  "balance": "Balance",
+  "@balance": {
+    "description": "Balance label"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode setting"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting"
+  },
+  "vietnamese": "Vietnamese",
+  "@vietnamese": {
+    "description": "Vietnamese language option"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  "assetPageAppBarTitle": "Assets",
+  "assetPageLoadingWallet": "Loading wallet information...",
+  "assetPageGenericError": "An error occurred",
+  "assetPageRetry": "Retry",
+  "assetPageHeaderTitle": "Assets",
+  "assetPageCurrentBalance": "Current balance",
+  "assetPagePoints": "Points",
+  "assetPageLastUpdated": "Updated: {date}",
+  "@assetPageLastUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "assetPageTransferPoints": "Transfer points",
+  "assetPageFeatureDisabled": "This feature has been disabled",
+  "assetPageTransactionHistory": "Transaction history",
+  "assetPageDateRange": "From {start} to {end}",
+  "@assetPageDateRange": {
+    "placeholders": {
+      "start": {
+        "type": "Object"
+      },
+      "end": {
+        "type": "Object"
+      }
+    }
+  },
+  "assetPageNoTransactions": "No transactions yet",
+  "assetPageTransactionDetailTitle": "Transaction details",
+  "assetPageDetailContent": "Content",
+  "assetPageDetailType": "Transaction type",
+  "assetPageDetailAmount": "Amount",
+  "assetPageDetailBalanceAfter": "Balance after transaction",
+  "assetPageDetailTime": "Time",
+  "assetPageDetailStatus": "Status: ",
+  "assetPageClose": "Close",
+  "assetPageFilterByDate": "Filter by date",
+  "assetPageFromDate": "From date",
+  "assetPageSelectStartDate": "Select start date",
+  "assetPageToDate": "To date",
+  "assetPageSelectEndDate": "Select end date",
+  "assetPageCancel": "Cancel",
+  "assetPageApply": "Apply",
+  "notificationsPageTitle": "Notifications",
+  "notificationsPageEmpty": "No notifications",
+  "notificationsPageNoRelatedPage": "This notification has no related page",
+  "plantCellLocationPageTitle": "Plant Location",
+  "plantCellLocationPageErrorTitle": "An error occurred",
+  "plantCellLocationPageRetryButton": "Try again",
+  "plantCellLocationPageEmpty": "No planting cells",
+  "plantCellLocationPageTapHint": "Tap a cell to view plant and owner details",
+  "plantCellLocationPageStatTotal": "Total cells",
+  "plantCellLocationPageStatUsed": "Used",
+  "plantCellLocationPageStatAvailable": "Available",
+  "plantCellLocationPageLegendEmpty": "Empty",
+  "plantCellLocationPageLegendOther": "Other plants",
+  "plantCellLocationPageLegendMine": "Your plant",
+  "plantCellLocationPageCellNumber": "Cell {number}",
+  "@plantCellLocationPageCellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantCellLocationPageCellMine": "Your plant",
+  "plantCellLocationPageCellPlanted": "Planted",
+  "plantCellLocationPageBadgeMine": "Yours",
+  "plantCellLocationPageProductInfoTitle": "Plant information",
+  "plantCellLocationPageProductName": "Plant name:",
+  "plantCellLocationPageProductCode": "Plant code:",
+  "plantCellLocationPageProductAge": "Age:",
+  "plantCellLocationPageProductAgeValue": "{age} years",
+  "@plantCellLocationPageProductAgeValue": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantCellLocationPageProductStatus": "Status:",
+  "plantCellLocationPageProductBirthDate": "Birth date:",
+  "plantCellLocationPageConsignor": "Consignor:",
+  "plantCellLocationPageCareRenewalDate": "Care & protection fee renewal:",
+  "plantCellLocationPageImagesLabel": "Images:",
+  "plantCellLocationPageOwnerInfoTitle": "Owner information",
+  "plantCellLocationPageCloseButton": "Close",
+  "sellerSellOrderDetailPageNoTradingToConfirm": "No transaction found to confirm",
+  "sellerSellOrderDetailPageNoTradingId": "Transaction ID not found",
+  "sellerSellOrderDetailPageConfirmReceivedTitle": "Confirm payment received",
+  "sellerSellOrderDetailPageConfirmReceivedContent": "Are you sure you have received the payment from the buyer? This action cannot be undone.",
+  "sellerSellOrderDetailPageConfirm": "Confirm",
+  "sellerSellOrderDetailPageConfirmSuccess": "Confirmation successful!",
+  "sellerSellOrderDetailPageConfirmFailed": "Confirmation failed. Please try again.",
+  "sellerSellOrderDetailPageCancelOrderTitle": "Cancel sell order",
+  "sellerSellOrderDetailPageCancelOrderContent": "Are you sure you want to cancel this sell order? This action cannot be undone.",
+  "sellerSellOrderDetailPageNoSellOrderId": "Sell order ID not found",
+  "sellerSellOrderDetailPageCancelSuccess": "Sell order cancelled successfully",
+  "sellerSellOrderDetailPageCancelFailed": "Failed to cancel sell order. Please try again.",
+  "sellerSellOrderDetailPageCancel": "Cancel",
+  "sellerSellOrderDetailPageTitle": "Sell order details",
+  "sellerSellOrderDetailPageLoadFailed": "Failed to load sell order information",
+  "sellerSellOrderDetailPageRetry": "Retry",
+  "sellerSellOrderDetailPageIReceivedMoney": "I have received the money",
+  "sellerSellOrderDetailPageCancelOrderButton": "Cancel sell order",
+  "sellerSellOrderDetailPageStatusActive": "On sale",
+  "sellerSellOrderDetailPageStatusCompleted": "Completed",
+  "sellerSellOrderDetailPageStatusBankingTransfering": "Bank transfer in progress",
+  "sellerSellOrderDetailPageStatusWaitingForConfirmation": "Awaiting payment confirmation",
+  "sellerSellOrderDetailPageStatusCancelled": "Cancelled",
+  "sellerSellOrderDetailPagePaymentBanking": "Bank transfer",
+  "sellerSellOrderDetailPagePaymentPoint": "Payment by points",
+  "sellerSellOrderDetailPagePaymentCash": "Cash",
+  "sellerSellOrderDetailPageServiceCare": "Care",
+  "sellerSellOrderDetailPageServiceInsurance": "Protection",
+  "sellerSellOrderDetailPageTradingStatusTrading": "In progress",
+  "sellerSellOrderDetailPageTradingStatusCompleted": "Completed",
+  "sellerSellOrderDetailPageTradingStatusCancelled": "Cancelled",
+  "sellerSellOrderDetailPageCellNumber": "Cell {number}",
+  "@sellerSellOrderDetailPageCellNumber": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellerSellOrderDetailPageLocationUnknown": "Unknown location",
+  "sellerSellOrderDetailPageProductSection": "Product",
+  "sellerSellOrderDetailPageAge": "Age",
+  "sellerSellOrderDetailPageAgeValue": "{age} years old",
+  "@sellerSellOrderDetailPageAgeValue": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellerSellOrderDetailPageProductStatus": "Status",
+  "sellerSellOrderDetailPageLocation": "Location",
+  "sellerSellOrderDetailPageOrderInfoSection": "Sell order information",
+  "sellerSellOrderDetailPagePrice": "Price",
+  "sellerSellOrderDetailPageQuantity": "Quantity",
+  "sellerSellOrderDetailPageRemainingQuantity": "Remaining quantity",
+  "sellerSellOrderDetailPageTradingTime": "Trading time",
+  "sellerSellOrderDetailPageTradingTimeValue": "{minutes} minutes",
+  "@sellerSellOrderDetailPageTradingTimeValue": {
+    "placeholders": {
+      "minutes": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellerSellOrderDetailPageStatus": "Status",
+  "sellerSellOrderDetailPageCreatedAt": "Created date",
+  "sellerSellOrderDetailPagePaymentMethodsSection": "Payment methods",
+  "sellerSellOrderDetailPageServicesSection": "Service fees",
+  "sellerSellOrderDetailPageServiceCancelled": "Cancelled",
+  "sellerSellOrderDetailPageServiceExpired": "Expired",
+  "sellerSellOrderDetailPageDaysRemainingExtended": "{days} days left (Extended)",
+  "@sellerSellOrderDetailPageDaysRemainingExtended": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellerSellOrderDetailPageDaysRemaining": "{days} days left",
+  "@sellerSellOrderDetailPageDaysRemaining": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellerSellOrderDetailPageTradingsSection": "Current buy orders",
+  "sellerSellOrderDetailPageNoTradings": "No transactions yet",
+  "sellerSellOrderDetailPageTradingNumber": "Transaction #{id}",
+  "@sellerSellOrderDetailPageTradingNumber": {
+    "placeholders": {
+      "id": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellerSellOrderDetailPageTransferDate": "Transfer date",
+  "sellerSellOrderDetailPageTransferCode": "Transaction code",
+  "sellerSellOrderDetailPageTransferImage": "Transfer image:",
+  "gardenSelectionPageTitle": "Select a garden",
+  "gardenSelectionPageErrorTitle": "An error occurred",
+  "gardenSelectionPageRetryButton": "Retry",
+  "gardenSelectionPageEmptyTitle": "No suitable garden",
+  "gardenSelectionPageEmptyMessage": "There are currently no gardens with beds suitable for the product's age of {age}.",
+  "@gardenSelectionPageEmptyMessage": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "gardenSelectionPageMatchingBeds": "{count} matching beds",
+  "@gardenSelectionPageMatchingBeds": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "personalInfoPageChooseAvatar": "Choose profile picture",
+  "personalInfoPageCamera": "Camera",
+  "personalInfoPageGallery": "Gallery",
+  "personalInfoPageImagePickError": "Error picking image: {error}",
+  "@personalInfoPageImagePickError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "personalInfoPageUpdateSuccess": "Information updated successfully!",
+  "personalInfoPageUpdateError": "Update error: {error}",
+  "@personalInfoPageUpdateError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "personalInfoPageManageAddresses": "Manage addresses",
+  "personalInfoPageNoAddresses": "No addresses yet",
+  "personalInfoPageDefaultAddress": "Default address",
+  "personalInfoPageSetAsDefault": "Set as default",
+  "personalInfoPageEdit": "Edit",
+  "personalInfoPageDelete": "Delete",
+  "personalInfoPageSetDefaultSuccess": "Set as default address",
+  "personalInfoPageSetDefaultFailed": "Could not set the default address. Please try again.",
+  "personalInfoPageSetDefaultError": "Error setting default address: {error}",
+  "@personalInfoPageSetDefaultError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "personalInfoPageDeleteConfirmTitle": "Confirm deletion",
+  "personalInfoPageDeleteConfirmMessage": "Are you sure you want to delete this address?",
+  "personalInfoPageCancel": "Cancel",
+  "personalInfoPageDeleteSuccess": "Address deleted successfully",
+  "personalInfoPageDeleteFailed": "Could not delete the address. Please try again.",
+  "personalInfoPageDeleteError": "Error deleting address: {error}",
+  "@personalInfoPageDeleteError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "personalInfoPageTitle": "Personal information",
+  "personalInfoPageLoadError": "Unable to load information",
+  "personalInfoPageRetry": "Retry",
+  "personalInfoPageSaveChanges": "Save changes",
+  "personalInfoPageBirthDateRequired": "Please enter your date of birth.",
+  "personalInfoPageBirthDateFormat": "The format must be dd/mm/yyyy.",
+  "personalInfoPageBirthDateInvalid": "Invalid date of birth.",
+  "personalInfoPageSelectDate": "Select date",
+  "personalInfoPageBirthDate": "Date of birth",
+  "personalInfoPageOk": "OK",
+  "onlineUsersPageTitle": "Online users",
+  "onlineUsersPageLoadError": "An error occurred while loading the online users list",
+  "onlineUsersPageRetryButton": "Retry",
+  "onlineUsersPageEmptyTitle": "No users are currently online",
+  "onlineUsersPageEmptySubtitle": "Please try again later",
+  "onlineUsersPageActiveStatus": "Active",
+  "sellOrderDetailPageTitle": "Sell Order Details",
+  "sellOrderDetailPageCodeLabel": "Plant code",
+  "sellOrderDetailPageBirthDateLabel": "Birth date",
+  "sellOrderDetailPageDaysOld": "days old",
+  "sellOrderDetailPageSellerLabel": "Seller",
+  "sellOrderDetailPageServicesSection": "Included service packages",
+  "sellOrderDetailPageServiceExpiry": "expires:",
+  "sellOrderDetailPageNotFound": "Sell order not found",
+  "sellOrderDetailPagePriceLabel": "Price",
+  "sellOrderDetailPageQuantityLabel": "Quantity",
+  "sellOrderDetailPageQuantityValue": "{count} trees",
+  "@sellOrderDetailPageQuantityValue": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellOrderDetailPagePaymentMethods": "Payment methods",
+  "sellOrderDetailPageServicesTitle": "Remaining care & protection time",
+  "sellOrderDetailPageServiceCancelled": "Cancelled",
+  "sellOrderDetailPageServiceExtended": "Extended",
+  "sellOrderDetailPageServiceExpired": "Expired",
+  "sellOrderDetailPageServiceItem": "{name}: {status}",
+  "@sellOrderDetailPageServiceItem": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "sellOrderDetailPageBuyError": "Error creating buy order",
+  "sellOrderDetailPageMissingBankingInfo": "Missing banking information",
+  "sellOrderDetailPageUnexpectedResult": "An unexpected result occurred",
+  "sellOrderDetailPageContinueBuy": "Continue to buy",
+  "blogDetailPageCategoryFallback": "Article",
+  "blogDetailPageAuthorLabel": "Author: ",
+  "blogDetailPagePublishedDate": "Published: {date}",
+  "@blogDetailPagePublishedDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "blogDetailPageImageLoadError": "Unable to load image",
+  "blogGalleryTitle": "Photos & videos",
+  "blogGalleryCounter": "{images} photos · {videos} videos",
+  "@blogGalleryCounter": {
+    "placeholders": {
+      "images": {
+        "type": "Object"
+      },
+      "videos": {
+        "type": "Object"
+      }
+    }
+  },
+  "blogGalleryVideoError": "This video cannot be played. Please try again later.",
+  "freeTreeCampaignPageLoadListError": "Unable to load the list of 1-year-old ginseng trees",
+  "freeTreeCampaignPageOpenFlowError": "Unable to open the tree claim flow. Please try again.",
+  "freeTreeCampaignPageIneligibleIdentityNotVerified": "Your account must be ID-verified before claiming a 1-year-old ginseng tree.",
+  "freeTreeCampaignPageIneligibleAlreadyUsed": "Your account has already used the free 1-year-old ginseng tree offer.",
+  "freeTreeCampaignPageIneligibleOutsideFirst100": "Your account is not part of the eligible group for this program.",
+  "freeTreeCampaignPageIneligibleLoginRequired": "You need to log in with an ID-verified account to claim this offer.",
+  "freeTreeCampaignPageIneligibleDefault": "Your account is not currently eligible for the free tree offer.",
+  "freeTreeCampaignPageButtonEnded": "Campaign has ended",
+  "freeTreeCampaignPageEndedMessage": "The 1-year ginseng gift campaign has ended. Thank you for your interest — please watch for iWE FARM's upcoming programs.",
+  "freeTreeCampaignPageTitle": "Claim a 1-year-old ginseng tree",
+  "freeTreeCampaignPageEmpty": "No eligible trees available yet",
+  "freeTreeCampaignPageHeaderTitle": "Free 1-year-old ginseng tree",
+  "freeTreeCampaignPageHeaderDescription": "Choose a 1-year-old ginseng tree and select the care and protection packages to claim the offer.",
+  "freeTreeCampaignPageRemainingCount": "{count} tree spots remaining",
+  "@freeTreeCampaignPageRemainingCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "freeTreeCampaignPageTreeLabel": "1-year-old ginseng tree",
+  "freeTreeCampaignPageButtonOpening": "Opening...",
+  "freeTreeCampaignPageButtonReceive": "Claim tree",
+  "freeTreeCampaignPageButtonVerify": "Verify to claim",
+  "freeTreeCampaignPageButtonIneligible": "Not eligible",
+  "freeTreeCampaignPageButtonOutOfStock": "Out of stock",
+  "transferSuccessScreenAppBarTitle": "Transaction successful",
+  "transferSuccessScreenHeaderTitle": "Transfer successful!",
+  "transferSuccessScreenTransactionIdLabel": "Transaction ID",
+  "transferSuccessScreenTimeLabel": "Time",
+  "transferSuccessScreenBalanceAfterLabel": "Balance after transaction",
+  "transferSuccessScreenRecipientInfoTitle": "Recipient information",
+  "transferSuccessScreenMessageTitle": "Message",
+  "transferSuccessScreenCopiedSnackBar": "Transaction ID copied",
+  "transferSuccessScreenHomeButton": "Back to home",
+  "addAddressPageLoadProvincesError": "Error loading province data: {error}",
+  "@addAddressPageLoadProvincesError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "addAddressPageSelectLocationError": "Please select a province/city and ward",
+  "addAddressPageUpdateSuccess": "Address updated successfully!",
+  "addAddressPageAddSuccess": "Address added successfully!",
+  "addAddressPageAddErrorWithCode": "Error adding address ({code})",
+  "@addAddressPageAddErrorWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "Object"
+      }
+    }
+  },
+  "addAddressPageServerFormatError": "Server data format error. Please try again later.",
+  "addAddressPageAddError": "Error adding address: {error}",
+  "@addAddressPageAddError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "addAddressPageEditTitle": "Edit address",
+  "addAddressPageAddTitle": "Add new address",
+  "addAddressPageNameLabel": "Recipient's full name",
+  "addAddressPageNameRequired": "Please enter the full name",
+  "addAddressPagePhoneLabel": "Phone number",
+  "addAddressPagePhoneRequired": "Please enter the phone number",
+  "addAddressPagePhoneInvalid": "Invalid phone number",
+  "addAddressPageDetailAddressLabel": "Detailed address",
+  "addAddressPageDetailAddressHint": "House number, street name...",
+  "addAddressPageDetailAddressRequired": "Please enter the detailed address",
+  "addAddressPageAreaLabel": "Area",
+  "addAddressPageSelectProvinceHint": "Select province/city",
+  "addAddressPageSelectWardHint": "Select ward",
+  "addAddressPageSearchHint": "Search...",
+  "addAddressPageNoResults": "No results found",
+  "addAddressPageSetAsDefault": "Set as default address",
+  "addAddressPagePreviewTitle": "Address preview",
+  "addAddressPageReceiverNamePlaceholder": "Recipient name",
+  "addAddressPageDefaultBadge": "Default address",
+  "addAddressPageUpdateButton": "Update address",
+  "addAddressPageSaveButton": "Save address",
+  "dashboardPageOfferRemainingLabel": "Offer still available",
+  "dashboardPageGiftFirstCustomers": "Get a free 1-year-old ginseng tree for the first 1000 customers",
+  "dashboardPageVerifyIdentityPrompt": "You need to verify your ID before receiving the tree. Tap to complete verification and keep your chance at the offer. {count} spots left.",
+  "@dashboardPageVerifyIdentityPrompt": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "dashboardPageClaimTreePrompt": "Tap Claim Tree to choose a 1-year-old ginseng tree and complete the steps to receive the offer. {count} spots left.",
+  "@dashboardPageClaimTreePrompt": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "dashboardPageLaterButton": "Later",
+  "dashboardPageVerifyToClaimButton": "Verify to claim",
+  "dashboardPageLoadCategoriesError": "Unable to load categories. Please try again.",
+  "dashboardPageLoadProductsError": "Unable to load products. Please try again.",
+  "dashboardPageBuyTreeAction": "Buy trees",
+  "dashboardPageStoreAction": "Store",
+  "dashboardPagePromotionAction": "Promotion",
+  "dashboardPageInviteFriendsAction": "Invite friends",
+  "dashboardPageInformationTitle": "Information",
+  "dashboardPageViewAll": "View all",
+  "phoneRegisterPagePleaseEnterFullName": "Please enter your full name",
+  "phoneRegisterPagePleaseEnterPhone": "Please enter your phone number",
+  "phoneRegisterPageInvalidPhone": "Invalid phone number",
+  "phoneRegisterPageVerificationFailed": "Verification failed",
+  "phoneRegisterPageTooManyRequests": "Too many requests. Please try again later",
+  "phoneRegisterPageQuotaExceeded": "SMS limit exceeded. Please try again later",
+  "phoneRegisterPageNetworkError": "Network connection error. Please check your internet",
+  "phoneRegisterPageInternalErrorCode39": "Internal verification error (code 39). This may be caused by Play Integrity / reCAPTCHA configuration or missing SHA fingerprints in Firebase.\nPlease check the SHA-1 / SHA-256 in the Firebase Console, try on a real device (with Play Store), or add a test phone number in the Firebase Console.",
+  "phoneRegisterPageVerificationFailedWithReason": "Verification failed: {reason}",
+  "@phoneRegisterPageVerificationFailedWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneRegisterPageAuthErrorWithReason": "Authentication error: {reason}",
+  "@phoneRegisterPageAuthErrorWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneRegisterPageAppNotAuthorized": "The app is not configured correctly on the Firebase Console. Please contact support.",
+  "phoneRegisterPagePhoneNotConfigured": "Phone number registration is not configured. Please use email registration instead.",
+  "phoneRegisterPageNoticeTitle": "Notice",
+  "phoneRegisterPagePhoneUpdatingContent": "Phone number registration is currently being updated.\n\nPlease use email registration to continue.",
+  "phoneRegisterPageClose": "Close",
+  "phoneRegisterPageRegisterWithEmail": "Register with Email",
+  "phoneRegisterPageSendOtpError": "Error sending the IWEFARM OTP. Please try again.",
+  "phoneRegisterPageOtpSent": "The IWEFARM OTP code has been sent to your phone number",
+  "phoneRegisterPageRegisterSuccess": "Registration successful!",
+  "phoneRegisterPageRegisterFailed": "Registration failed",
+  "phoneRegisterPageSignInErrorWithReason": "Error during authentication: {reason}",
+  "@phoneRegisterPageSignInErrorWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneRegisterPageEnterOtpTitle": "Enter IWEFARM OTP code",
+  "phoneRegisterPageOtpSentToPhone": "The IWEFARM OTP code has been sent to the phone number {phone}",
+  "@phoneRegisterPageOtpSentToPhone": {
+    "placeholders": {
+      "phone": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneRegisterPageOtpLabel": "OTP code",
+  "phoneRegisterPageOtpHint": "6 digits",
+  "phoneRegisterPageCancel": "Cancel",
+  "phoneRegisterPageResend": "Resend",
+  "phoneRegisterPageEnterOtp6Digits": "Please enter the 6-digit IWEFARM OTP code",
+  "phoneRegisterPageInvalidSession": "Invalid verification session",
+  "phoneRegisterPageConfirm": "Confirm",
+  "phoneRegisterPageTitle": "Register with phone number",
+  "phoneRegisterPageInfoText": "We will send an OTP code to verify your phone number",
+  "phoneRegisterPageFullNameLabel": "Full name",
+  "phoneRegisterPagePhoneLabel": "Phone number",
+  "phoneRegisterPageInviteCodeLabel": "Invite code (optional)",
+  "phoneRegisterPageSendOtpButton": "Send IWEFARM OTP code",
+  "phoneRegisterPageNoteLabel": "Note:",
+  "phoneRegisterPageNoteInternational": "• Enter an international phone number including the country code",
+  "phoneRegisterPageNoteExample": "• Example: 0912345678, +84912345678, +14155552671",
+  "tradingFloorPageEmptyTitle": "No sell orders yet",
+  "tradingFloorPageEmptySubtitle": "There are currently no sell orders on the floor",
+  "tradingFloorPageBuyButton": "Buy",
+  "tradingFloorPageUnavailableButton": "N/A",
+  "tradingFloorPageMonthsAgo": "{count} months ago",
+  "@tradingFloorPageMonthsAgo": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "tradingFloorPageDaysAgo": "{count} days ago",
+  "@tradingFloorPageDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "tradingFloorPageHoursAgo": "{count} hours ago",
+  "@tradingFloorPageHoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "tradingFloorPageMinutesAgo": "{count} minutes ago",
+  "@tradingFloorPageMinutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "tradingFloorPageJustNow": "Just now",
+  "tradingFloorPageProcessingBuy": "Processing purchase of {quantity} trees from {seller}",
+  "@tradingFloorPageProcessingBuy": {
+    "placeholders": {
+      "quantity": {
+        "type": "Object"
+      },
+      "seller": {
+        "type": "Object"
+      }
+    }
+  },
+  "chatPageErrorLoadMessages": "An error occurred while loading messages",
+  "chatPageErrorSendMessage": "An error occurred while sending the message",
+  "chatPageErrorDeleteMessage": "An error occurred while deleting the message",
+  "chatPageDeleteMessageTitle": "Delete message",
+  "chatPageDeleteMessageContent": "Are you sure you want to delete this message?",
+  "chatPageCancel": "Cancel",
+  "chatPageDelete": "Delete",
+  "chatPageOnlineStatus": "Active now",
+  "chatPageRetry": "Retry",
+  "chatPageInputHint": "Type a message...",
+  "documentPageTitle": "Identity document",
+  "documentPageLoadError": "Unable to load information",
+  "documentPageRetry": "Retry",
+  "documentPageEmptyTitle": "No identity document yet",
+  "documentPageEmptySubtitle": "Add an identity document to verify your account",
+  "documentPageAddButton": "Add document",
+  "documentPageIdNumberLabel": "No.: {number}",
+  "@documentPageIdNumberLabel": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "documentPageImagesSection": "Document images",
+  "documentPageFrontSide": "Front side",
+  "documentPageBackSide": "Back side",
+  "documentPageReuploadButton": "Upload new document",
+  "documentPageInfoApproved": "Your identity document has been verified. Contact support if you need to change any information.",
+  "documentPageInfoRejected": "Your identity document was rejected. Please contact support for details or upload it again.",
+  "documentPageInfoPending": "Your identity document is awaiting admin approval. This may take a few business days.",
+  "documentPagePickImageError": "Error selecting image: {error}",
+  "@documentPagePickImageError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "documentPageOcrSuccess": "Information was auto-filled from the image. Please double-check it.",
+  "documentPageOcrFailed": "Could not read the document image",
+  "documentPageMissingImages": "Please select both the front and back images",
+  "documentPageMustAcceptTerms": "Please accept the liability terms before uploading the document",
+  "documentPageUploadSuccess": "Uploaded successfully!",
+  "documentPageUploadFailed": "Upload failed",
+  "documentPageUploadSuccessReload": "Uploaded successfully. Please reload the verification page.",
+  "documentPageSheetAddTitle": "Add identity document",
+  "documentPageRejectedNote": "Your previous document was rejected. Please upload a new one.",
+  "documentPagePrefilledInfo": "The document type and number have been pre-filled. Please select new images to upload.",
+  "documentPageFrontImageLabel": "Front image",
+  "documentPagePickFrontImage": "Select front image",
+  "documentPageBackImageLabel": "Back image",
+  "documentPagePickBackImage": "Select back image",
+  "documentPagePickBothHint": "Select both the front and back images to review the information before uploading.",
+  "documentPageOcrLoading": "Reading information from the document image...",
+  "documentPageTypeLabel": "Document type",
+  "documentPageIdNumberFieldLabel": "Document number",
+  "documentPageIdNumberHint": "Enter document number",
+  "documentPageIdNumberRequired": "Please enter the document number",
+  "documentPageIdNumberTooShort": "The document number must be at least 8 characters",
+  "documentPageFullNameLabel": "Full name",
+  "documentPageFullNameHint": "Enter full name",
+  "documentPageDobLabel": "Date of birth",
+  "documentPageDateHint": "dd/mm/yyyy",
+  "documentPageGenderLabel": "Gender",
+  "documentPageGenderHint": "Male/Female",
+  "documentPageAddressLabel": "Permanent address",
+  "documentPageAddressHint": "Enter permanent address",
+  "documentPageIssueDateLabel": "Issue date",
+  "documentPageExpiryDateLabel": "Expiry date",
+  "documentPageIssuePlaceLabel": "Place of issue",
+  "documentPageIssuePlaceHint": "Enter place of issue",
+  "documentPageTermsDisclaimer": "The customer is responsible for the accuracy of the information and document images uploaded. IWEFARM is not liable for any errors, forgery, or inaccurate information provided by the customer.",
+  "documentPageTermsConsent": "I confirm that the document information is accurate and agree to the liability terms, releasing IWEFARM from liability for any errors originating from the customer.",
+  "documentPageUploadButton": "Upload",
+  "documentPageFieldRequired": "Please enter {label}",
+  "@documentPageFieldRequired": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "documentPageDateFormatError": "The format must be dd/mm/yyyy",
+  "processedProductDetailPageCartFetchError": "Unable to retrieve cart information",
+  "processedProductDetailPageGenericError": "An error occurred: {error}",
+  "@processedProductDetailPageGenericError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "processedProductDetailPageQuantityDialogTitle": "Enter quantity",
+  "processedProductDetailPageQuantityHint": "Enter quantity",
+  "processedProductDetailPageRemainingStock": "{count} left",
+  "@processedProductDetailPageRemainingStock": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "processedProductDetailPageCancel": "Cancel",
+  "processedProductDetailPageConfirm": "Confirm",
+  "processedProductDetailPageInStock": "In stock: {count} products",
+  "@processedProductDetailPageInStock": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "processedProductDetailPageOutOfStock": "Out of stock",
+  "processedProductDetailPageDescriptionTitle": "Product description",
+  "processedProductDetailPageProductCode": "Product code",
+  "processedProductDetailPageStockStatus": "Stock status",
+  "processedProductDetailPageStockAvailable": "{count} products available",
+  "@processedProductDetailPageStockAvailable": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "processedProductDetailPageLoginRequiredTitle": "Login required",
+  "processedProductDetailPageLoginRequiredAddToCart": "You need to log in to add products to your cart.",
+  "processedProductDetailPageLogin": "Log in",
+  "processedProductDetailPageAddedToCart": "{name} (x{quantity}) has been added to your cart!",
+  "@processedProductDetailPageAddedToCart": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "quantity": {
+        "type": "Object"
+      }
+    }
+  },
+  "processedProductDetailPageLoginRequiredBuy": "You need to log in to purchase products.",
+  "processedProductDetailPageBuyNow": "Buy now",
+  "processedProductDetailPageNoDescription": "No description",
+  "processedProductDetailPageCollapse": "Collapse",
+  "processedProductDetailPageSeeMore": "See more",
+  "preOrderPageTitle": "Confirm Order",
+  "preOrderPageOrderSummary": "Order Summary",
+  "preOrderPageCustomerInfo": "Customer Information",
+  "preOrderPageInsufficientPointsSwitched": "Insufficient point balance for this order, switched to {name}.",
+  "@preOrderPageInsufficientPointsSwitched": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageErrorLoadingPaymentMethods": "Error loading payment methods: {error}",
+  "@preOrderPageErrorLoadingPaymentMethods": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageQuantityUpdated": "Quantity updated",
+  "preOrderPageUpdateError": "Update error: {error}",
+  "@preOrderPageUpdateError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageEnterQuantity": "Enter quantity",
+  "preOrderPageStockRemaining": "{count} left",
+  "@preOrderPageStockRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageCancel": "Cancel",
+  "preOrderPageConfirm": "Confirm",
+  "preOrderPageEnterShippingAddress": "Please enter a shipping address",
+  "preOrderPageReadAndAgreeContract": "Please read and agree to the contract before placing your order",
+  "preOrderPageSelectPaymentMethod": "Select a payment method",
+  "preOrderPageInsufficientPointsSelectOther": "Insufficient point balance, please choose another payment method.",
+  "preOrderPageSelectShippingMethod": "Select a shipping method",
+  "preOrderPageConfirmPayment": "Confirm Payment",
+  "preOrderPageEnterPinForPointPayment": "Enter your PIN to confirm payment with points",
+  "preOrderPageIncorrectPin": "Incorrect PIN. Please try again.",
+  "preOrderPageOrderFailed": "Order failed: {error}",
+  "@preOrderPageOrderFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageCareFeeLine": "• Care {years} year(s): {price} VND x{quantity}",
+  "@preOrderPageCareFeeLine": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      },
+      "price": {
+        "type": "Object"
+      },
+      "quantity": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageInsuranceFeeLine": "• Plant protection {years} year(s): {price} VND x{quantity}",
+  "@preOrderPageInsuranceFeeLine": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      },
+      "price": {
+        "type": "Object"
+      },
+      "quantity": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageGiftOnePlantPromo": "• Offer: 1 free plant",
+  "preOrderPageFeePerYearLine": "• {label}/year: {price} VND x{quantity}",
+  "@preOrderPageFeePerYearLine": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      },
+      "price": {
+        "type": "Object"
+      },
+      "quantity": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageSubtotalLabel": "Subtotal:",
+  "preOrderPageShippingFeeLabel": "Shipping fee:",
+  "preOrderPageTotalFeeLabel": "Total {label}:",
+  "@preOrderPageTotalFeeLabel": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageVatLabelWithPercent": "{label} (10%):",
+  "@preOrderPageVatLabelWithPercent": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageGrandTotalLabel": "Grand total:",
+  "orderBreakdownBought": "Plants purchased",
+  "orderBreakdownGift": "Bonus plants",
+  "orderBreakdownTotalOwned": "Total plants owned",
+  "orderBreakdownTotalPaid": "Total payable (VAT included)",
+  "orderBreakdownPointsRefund": "The leftover under one plant is refunded as {amount} in points",
+  "@orderBreakdownPointsRefund": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageFullNameLabel": "Full name *",
+  "preOrderPageEnterFullName": "Please enter your full name",
+  "preOrderPagePhoneLabel": "Phone number *",
+  "preOrderPageEnterPhone": "Please enter your phone number",
+  "preOrderPageInvalidPhone": "Invalid phone number",
+  "preOrderPageInvalidEmail": "Invalid email",
+  "preOrderPageShippingAddressLabel": "Shipping address *",
+  "preOrderPageAddressDefaultSuffix": "{address} (Default)",
+  "@preOrderPageAddressDefaultSuffix": {
+    "placeholders": {
+      "address": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageEnterNewAddress": "Enter a new address...",
+  "preOrderPageSelectShippingAddress": "Please select a shipping address",
+  "preOrderPageNewAddressLabel": "Enter new address *",
+  "preOrderPageShippingMethod": "Shipping method",
+  "preOrderPageNoShippingMethods": "No shipping methods available",
+  "preOrderPageShippingDuration": "Duration: {duration}",
+  "@preOrderPageShippingDuration": {
+    "placeholders": {
+      "duration": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPagePaymentMethod": "Payment method",
+  "preOrderPageNoPaymentMethods": "No payment methods available",
+  "preOrderPageInsufficientPoints": "Insufficient points",
+  "preOrderPageInsufficientPointsForOrder": "Insufficient point balance to pay for this order.",
+  "preOrderPageInsufficientPointsWarning": "Your current point balance is not enough for this order. Please choose another payment method.",
+  "preOrderPagePaymentSameDayReminder": "Please pay within the day. The order will be automatically cancelled the next day.",
+  "preOrderPageNoteLabel": "Note",
+  "preOrderPageCheckout": "Checkout",
+  "createBuyRequestTabStatusActive": "Waiting to match",
+  "createBuyRequestTabStatusPartiallyMatched": "Partially matched",
+  "createBuyRequestTabStatusMatched": "Matched, awaiting payment",
+  "createBuyRequestTabStatusCompleted": "Completed",
+  "createBuyRequestTabStatusCancelled": "Cancelled",
+  "createBuyRequestTabPaymentBanking": "Bank transfer",
+  "createBuyRequestTabPaymentPoint": "Point wallet",
+  "createBuyRequestTabCreateSuccess": "Buy order created successfully",
+  "createBuyRequestTabCreateFailed": "Failed to create buy order",
+  "createBuyRequestTabCancelDialogTitle": "Cancel buy order",
+  "createBuyRequestTabCancelDialogContent": "Are you sure you want to cancel this buy order?",
+  "createBuyRequestTabCancelConfirm": "Cancel order",
+  "createBuyRequestTabCancelSuccess": "Buy order cancelled",
+  "createBuyRequestTabCancelFailed": "Failed to cancel buy order",
+  "createBuyRequestTabAddBankBeforeSell": "Please add a bank account before selling",
+  "createBuyRequestTabSellDialogTitle": "Sell into buy order",
+  "createBuyRequestTabSellDialogContent": "Sell plant {name} at {price}?",
+  "@createBuyRequestTabSellDialogContent": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "price": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabSellConfirm": "Confirm",
+  "createBuyRequestTabSellSuccess": "Sold into buy order",
+  "createBuyRequestTabSellFailed": "Failed to sell into buy order",
+  "createBuyRequestTabClose": "Close",
+  "createBuyRequestTabMyRequestsHeader": "My buy orders",
+  "createBuyRequestTabNoMyRequests": "You have not created any buy orders yet",
+  "createBuyRequestTabMatchedHeader": "Orders suitable to sell",
+  "createBuyRequestTabNoMatchedRequests": "No buy orders match your plants yet",
+  "createBuyRequestTabFormTitle": "Create buy order",
+  "createBuyRequestTabFieldAge": "Plant age",
+  "createBuyRequestTabHintOptional": "Optional",
+  "createBuyRequestTabFieldStatus": "Status",
+  "createBuyRequestTabStatusHealthy": "Healthy plant",
+  "createBuyRequestTabStatusFlowering": "Flowering plant",
+  "createBuyRequestTabStatusAny": "No preference",
+  "createBuyRequestTabValidatorAge": "Please select the plant age you want to buy",
+  "createBuyRequestTabFieldPrice": "Buy price per plant",
+  "createBuyRequestTabHintPrice": "E.g. 25,000,000",
+  "createBuyRequestTabValidatorPrice": "Please enter a buy price",
+  "createBuyRequestTabFieldQuantity": "Quantity",
+  "createBuyRequestTabValidatorQuantity": "Enter quantity",
+  "createBuyRequestTabFieldTradingTime": "Trading time (minutes)",
+  "createBuyRequestTabValidatorTradingTime": "Enter minutes",
+  "createBuyRequestTabFieldPayment": "Payment",
+  "createBuyRequestTabFieldNote": "Note",
+  "createBuyRequestTabHintNote": "Additional requirements if any",
+  "createBuyRequestTabSubmitting": "Creating...",
+  "createBuyRequestTabSubmitButton": "Create buy order",
+  "createBuyRequestTabCancel": "Cancel",
+  "createBuyRequestTabSell": "Sell",
+  "createBuyRequestTabMatchingCount": "{count} matching plants",
+  "@createBuyRequestTabMatchingCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabQuantityPayment": "Qty: {remaining}/{quantity} • {payment}",
+  "@createBuyRequestTabQuantityPayment": {
+    "placeholders": {
+      "remaining": {
+        "type": "Object"
+      },
+      "quantity": {
+        "type": "Object"
+      },
+      "payment": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabAgeYears": "{age} years old",
+  "@createBuyRequestTabAgeYears": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabMinutes": "{minutes} minutes",
+  "@createBuyRequestTabMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabBuyer": "Buyer: {name}",
+  "@createBuyRequestTabBuyer": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabPickerTitle": "Select a plant to sell",
+  "createBuyRequestTabMatchedPrice": "Matched price: {price}",
+  "@createBuyRequestTabMatchedPrice": {
+    "placeholders": {
+      "price": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabReceivingAccount": "Receiving account",
+  "createBuyRequestTabBankDefault": "Bank",
+  "createBuyRequestTabPlantNumber": "Plant #{id}",
+  "@createBuyRequestTabPlantNumber": {
+    "placeholders": {
+      "id": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabProductAgeStatus": "{age} years old • {status}",
+  "@createBuyRequestTabProductAgeStatus": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "createBuyRequestTabBasePrice": "Base price: {price}",
+  "@createBuyRequestTabBasePrice": {
+    "placeholders": {
+      "price": {
+        "type": "Object"
+      }
+    }
+  },
+  "searchUserDialogEmptyEmailError": "Please enter an email",
+  "searchUserDialogTitle": "Find user",
+  "searchUserDialogEmailLabel": "Email/Phone",
+  "searchUserDialogEmailHint": "Enter the user's email or phone number",
+  "searchUserDialogCancelButton": "Cancel",
+  "searchUserDialogStartChatButton": "Start chat",
+  "searchUserDialogSearchButton": "Search",
+  "plantDetailScreenLoadError": "Unable to load plant details: {error}",
+  "@plantDetailScreenLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenLoading": "Loading plant details...",
+  "plantDetailScreenGenericError": "An error occurred",
+  "plantDetailScreenRetry": "Retry",
+  "plantDetailScreenNoImages": "No images yet",
+  "plantDetailScreenBasicInfo": "Basic information",
+  "plantDetailScreenPlantName": "Plant name",
+  "plantDetailScreenDescription": "Description",
+  "plantDetailScreenAge": "Age",
+  "plantDetailScreenCurrentValue": "Current value",
+  "plantDetailScreenBasePrice": "Base price",
+  "plantDetailScreenServiceFee": "Service fee",
+  "plantDetailScreenQuantity": "Quantity",
+  "plantDetailScreenStatus": "Status",
+  "plantDetailScreenStatusActive": "Active",
+  "plantDetailScreenStatusInactive": "Inactive",
+  "plantDetailScreenHarvestPlant": "Harvest plant",
+  "plantDetailScreenProcessing": "Processing...",
+  "plantDetailScreenHarvest": "Harvest",
+  "plantDetailScreenPlantingLocation": "Planting location",
+  "plantDetailScreenGarden": "Garden",
+  "plantDetailScreenBed": "Bed",
+  "plantDetailScreenCell": "Cell",
+  "plantDetailScreenNoInfo": "No information",
+  "plantDetailScreenNoCellSelected": "You have not selected a planting cell",
+  "plantDetailScreenViewLocationOnMap": "View location on map",
+  "plantDetailScreenDetailInfo": "Detailed information",
+  "plantDetailScreenPlantCode": "Plant code",
+  "plantDetailScreenDetailedStatus": "Detailed status",
+  "plantDetailScreenBirthDate": "Birth date",
+  "plantDetailScreenCreatedAt": "Created date",
+  "plantDetailScreenUpdatedAt": "Last updated",
+  "plantDetailScreenCareHistory": "Care history",
+  "plantDetailScreenNote": "Note: {note}",
+  "@plantDetailScreenNote": {
+    "placeholders": {
+      "note": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenSurveillanceCamera": "Surveillance camera",
+  "plantDetailScreenUsername": "Username",
+  "plantDetailScreenNoCamera": "No camera",
+  "plantDetailScreenServicesInUse": "Services in use",
+  "plantDetailScreenServiceFrom": "From: {date}",
+  "@plantDetailScreenServiceFrom": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenServiceTo": "To: {date}",
+  "@plantDetailScreenServiceTo": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenExpired": "Expired",
+  "plantDetailScreenRemainingTime": "Remaining time: {time}",
+  "@plantDetailScreenRemainingTime": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenAmount": "Amount: {amount}",
+  "@plantDetailScreenAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenRenewService": "Renew service",
+  "plantDetailScreenNoDescription": "No description available",
+  "plantDetailScreenCollapse": "Collapse",
+  "plantDetailScreenShowMore": "Show more",
+  "plantDetailScreenNotAvailable": "Not available",
+  "plantDetailScreenQrCode": "Plant QR code",
+  "plantDetailScreenScanQrHint": "Scan the code to view plant information",
+  "plantDetailScreenSaving": "Saving...",
+  "plantDetailScreenDownload": "Download",
+  "plantDetailScreenShare": "Share",
+  "plantDetailScreenQrNotReady": "Identification QR code is not ready",
+  "plantDetailScreenQrNotReadyHint": "Please select a planting location (Garden, Bed, Cell) in the Planting location section to activate the identification QR code and start tracking your plant.",
+  "plantDetailScreenCannotLoadQr": "Unable to load QR code",
+  "plantDetailScreenQrSaved": "QR code saved to: {fileName}",
+  "@plantDetailScreenQrSaved": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenQrSaveError": "Error saving QR code: {error}",
+  "@plantDetailScreenQrSaveError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenCannotShareQr": "Unable to share QR code",
+  "plantDetailScreenShareQrText": "Plant QR code: {name}",
+  "@plantDetailScreenShareQrText": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenQrShareError": "Error sharing QR code: {error}",
+  "@plantDetailScreenQrShareError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenReceiveInfoTitle": "Plant delivery information",
+  "plantDetailScreenRecipientName": "Recipient name",
+  "plantDetailScreenRecipientNameRequired": "Please enter the recipient's name",
+  "plantDetailScreenPhoneNumber": "Phone number",
+  "plantDetailScreenPhoneNumberRequired": "Please enter a phone number",
+  "plantDetailScreenEmail": "Email",
+  "plantDetailScreenInvalidEmail": "Invalid email",
+  "plantDetailScreenDeliveryAddress": "Delivery address",
+  "plantDetailScreenDeliveryAddressRequired": "Please enter a delivery address",
+  "plantDetailScreenShippingFee": "Shipping fee",
+  "plantDetailScreenInvalidShippingFee": "Invalid shipping fee",
+  "plantDetailScreenNoteField": "Note",
+  "plantDetailScreenCancel": "Cancel",
+  "plantDetailScreenConfirm": "Confirm",
+  "plantDetailScreenHarvestRequestCreated": "Harvest request created",
+  "plantDetailScreenHarvestRequestError": "Error creating harvest request: {error}",
+  "@plantDetailScreenHarvestRequestError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenExtendSuccess": "Service renewed successfully",
+  "plantDetailScreenExtendError": "Error renewing service: {error}",
+  "@plantDetailScreenExtendError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenExtendPaymentTitle": "Service renewal payment",
+  "plantDetailScreenLoadDataError": "Unable to load data: {error}",
+  "@plantDetailScreenLoadDataError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenExtendServiceTitle": "Renew {serviceName}",
+  "@plantDetailScreenExtendServiceTitle": {
+    "placeholders": {
+      "serviceName": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenSelectRenewalPackage": "Select renewal package:",
+  "plantDetailScreenYears": "{years} year(s)",
+  "@plantDetailScreenYears": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenPaymentMethod": "Payment method:",
+  "cellSelectionDirectPageSelectAtLeastOne": "Please select at least one planting cell",
+  "cellSelectionDirectPageSelectExactCount": "Please select exactly {count} planting cells for your trees",
+  "@cellSelectionDirectPageSelectExactCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageAssignSuccess": "Successfully assigned {count} planting cells to your trees",
+  "@cellSelectionDirectPageAssignSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPagePartialResult": "Successfully assigned {success} cells, {fail} failed.",
+  "@cellSelectionDirectPagePartialResult": {
+    "placeholders": {
+      "success": {
+        "type": "Object"
+      },
+      "fail": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageResultDialogTitle": "Cell assignment result",
+  "cellSelectionDirectPageCloseButton": "Close",
+  "cellSelectionDirectPageAssignError": "Error assigning cells: {error}",
+  "@cellSelectionDirectPageAssignError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageMaxSelection": "You can select at most {count} planting cells",
+  "@cellSelectionDirectPageMaxSelection": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageTitle": "Select planting cell",
+  "cellSelectionDirectPageSelectedCount": "Selected: {selected}/{total}",
+  "@cellSelectionDirectPageSelectedCount": {
+    "placeholders": {
+      "selected": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageAvailableCount": "Available: {count} cells",
+  "@cellSelectionDirectPageAvailableCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageAssignButton": "Assign {count} cells",
+  "@cellSelectionDirectPageAssignButton": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageErrorTitle": "An error occurred",
+  "cellSelectionDirectPageRetryButton": "Retry",
+  "cellSelectionDirectPageEmptyTitle": "No planting cells",
+  "cellSelectionDirectPageEmptyDescription": "This bed currently has no planting cells.",
+  "cellSelectionDirectPageBedInfoTitle": "Bed information",
+  "cellSelectionDirectPageStatTotal": "Total: {count} cells",
+  "@cellSelectionDirectPageStatTotal": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageStatUsed": "Used: {count} cells",
+  "@cellSelectionDirectPageStatUsed": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageStatAvailable": "Available: {count} cells",
+  "@cellSelectionDirectPageStatAvailable": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageNeedToSelect": "Need to select {cells} cells for your {trees} trees (age {age})",
+  "@cellSelectionDirectPageNeedToSelect": {
+    "placeholders": {
+      "cells": {
+        "type": "Object"
+      },
+      "trees": {
+        "type": "Object"
+      },
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionDirectPageSwipeHint": "Swipe horizontally to see more cells",
+  "cellSelectionDirectPageLegendEmpty": "Empty",
+  "cellSelectionDirectPageLegendSelected": "Selected",
+  "cellSelectionDirectPageLegendUsed": "Used",
+  "registerPagePasswordMismatch": "Password confirmation does not match",
+  "registerPageRegisterError": "Registration error: {error}",
+  "@registerPageRegisterError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "registerPageTitle": "Sign Up",
+  "registerPageFullNameLabel": "Full name",
+  "registerPageEmailLabel": "Email",
+  "registerPageEmailInvalid": "Invalid email format",
+  "registerPagePasswordLabel": "Password (at least 6 characters)",
+  "registerPagePasswordTooShort": "Password must be at least 6 characters",
+  "registerPageConfirmPasswordLabel": "Re-enter password",
+  "registerPageInviteCodeLabel": "Invite code (optional)",
+  "registerPageRegisterButton": "Sign Up",
+  "registerPageOr": "Or",
+  "registerPagePhoneRegisterButton": "Sign up with phone number",
+  "registerPageAlreadyHaveAccount": "Already have an account? ",
+  "registerPageLoginLink": "Log In",
+  "cartPageFeeUpdateSuccess": "Fee package updated successfully",
+  "cartPageEmptyCartMessage": "Your cart is empty!",
+  "cartPageSelectAtLeastOne": "Please select at least one product!",
+  "cartPageTitle": "Cart",
+  "cartPageLoginRequiredTitle": "Log in to view your cart",
+  "cartPageLoginRequiredMessage": "You need to log in to view and manage your cart",
+  "cartPageLoginNow": "Log in now",
+  "cartPageSelectAll": "Select all",
+  "cartPageItemCount": "{selected}/{total} products",
+  "@cartPageItemCount": {
+    "placeholders": {
+      "selected": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      }
+    }
+  },
+  "cartPageRemoveDialogTitle": "Remove item from cart",
+  "cartPageRemoveDialogMessage": "Are you sure you want to remove \"{name}\" from your cart?",
+  "@cartPageRemoveDialogMessage": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "cartPageCancel": "Cancel",
+  "cartPageDelete": "Delete",
+  "bankingInfoPageTitle": "Transfer information",
+  "bankingInfoPageAccountNumberLabel": "Account number",
+  "bankingInfoPageAccountNumberCopied": "Account number copied",
+  "bankingInfoPageTransferContentLabel": "Transfer content",
+  "bankingInfoPageTransferContentCopied": "Transfer content copied",
+  "bankingInfoPageTradingId": "Transaction ID: {id}",
+  "@bankingInfoPageTradingId": {
+    "placeholders": {
+      "id": {
+        "type": "Object"
+      }
+    }
+  },
+  "bankingInfoPageTradingInProgress": "In progress",
+  "bankingInfoPageTransferTime": "Time: {time}",
+  "@bankingInfoPageTransferTime": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "bankingInfoPageNote": "Note: Please transfer the exact amount and payment content, then take a screenshot of the successful transfer and upload it for the seller to confirm.",
+  "bankingInfoPageImagePickError": "Error selecting image",
+  "bankingInfoPageTradingIdUnknown": "Unable to determine transaction ID",
+  "bankingInfoPageUploadFailed": "Upload failed. Please try again.",
+  "bankingInfoPageUploadButton": "Transferred, upload transfer image",
+  "aiChatPageTitle": "iWE FARM Assistant",
+  "aiChatPageNewChatTooltip": "Start a new chat",
+  "aiChatPageWelcomeMessage": "Hello, I can help with information about products, your trees, orders and payments on iWE FARM.",
+  "aiChatPageTypingIndicator": "Replying...",
+  "aiChatPageInputHint": "Type your question...",
+  "cellSelectionPageSelectAtLeastOne": "Please select at least one cell",
+  "cellSelectionPageSelectExact": "Please select exactly {count} cells for your trees",
+  "@cellSelectionPageSelectExact": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageNoTreeProduct": "No tree product found to assign cells",
+  "cellSelectionPageAssignSuccess": "Successfully assigned {count} cells to your trees",
+  "@cellSelectionPageAssignSuccess": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPagePartialResult": "Successfully assigned {success} cells, {fail} failed.",
+  "@cellSelectionPagePartialResult": {
+    "placeholders": {
+      "success": {
+        "type": "Object"
+      },
+      "fail": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageResultTitle": "Cell assignment result",
+  "cellSelectionPageClose": "Close",
+  "cellSelectionPageAssignError": "Error assigning cells: {error}",
+  "@cellSelectionPageAssignError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageMaxSelectable": "You can only select up to {count} cells",
+  "@cellSelectionPageMaxSelectable": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageSelectedCell": "Selected cell",
+  "cellSelectionPageCellLabel": "Cell {number}",
+  "@cellSelectionPageCellLabel": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageTitle": "Select cells - {bedName}",
+  "@cellSelectionPageTitle": {
+    "placeholders": {
+      "bedName": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageSelectedCount": "Selected: {selected}/{total}",
+  "@cellSelectionPageSelectedCount": {
+    "placeholders": {
+      "selected": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageAvailableCount": "Available: {count} cells",
+  "@cellSelectionPageAvailableCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageAssignButton": "Assign {count} cells",
+  "@cellSelectionPageAssignButton": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageErrorOccurred": "An error occurred",
+  "cellSelectionPageRetry": "Retry",
+  "cellSelectionPageNoCells": "No cells",
+  "cellSelectionPageNoCellsDescription": "This bed currently has no cells.",
+  "cellSelectionPageBedInfo": "Bed information",
+  "cellSelectionPageTotalCells": "Total: {count} cells",
+  "@cellSelectionPageTotalCells": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageUsedCells": "Used: {count} cells",
+  "@cellSelectionPageUsedCells": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageAvailableCells": "Available: {count} cells",
+  "@cellSelectionPageAvailableCells": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageNeedToSelect": "Need to select {cells} cells for your {trees} trees",
+  "@cellSelectionPageNeedToSelect": {
+    "placeholders": {
+      "cells": {
+        "type": "Object"
+      },
+      "trees": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageBedColumns": "Bed has {count} columns",
+  "@cellSelectionPageBedColumns": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cellSelectionPageSwipeToView": " Swipe to view",
+  "cellSelectionPageLegendEmpty": "Empty",
+  "cellSelectionPageLegendSelected": "Selected",
+  "cellSelectionPageLegendUsed": "Used",
+  "emptyConversationsWidgetTitle": "No conversations yet",
+  "emptyConversationsWidgetSubtitle": "Start your first conversation",
+  "emptyConversationsWidgetSearchUserButton": "Find users",
+  "transferPlantsDialogEmailOrPhoneRequired": "Please enter an email or phone number",
+  "transferPlantsDialogEmailOrPhoneInvalid": "Invalid email or phone number",
+  "transferPlantsDialogPinConfirmTitle": "Confirm plant transfer",
+  "transferPlantsDialogPinConfirmMessage": "Enter your PIN to confirm transferring {count} plants",
+  "@transferPlantsDialogPinConfirmMessage": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "transferPlantsDialogPinConfirmButton": "Confirm",
+  "transferPlantsDialogPinIncorrect": "Incorrect PIN. Please try again.",
+  "transferPlantsDialogTitle": "Transfer {count} plants",
+  "@transferPlantsDialogTitle": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "transferPlantsDialogRecipientLabel": "Recipient's email or phone number",
+  "transferPlantsDialogEmailOrPhoneHint": "Enter email or phone number...",
+  "transferPlantsDialogSearchUserButton": "Search user",
+  "transferPlantsDialogUnknownName": "Unknown name",
+  "transferPlantsDialogCancelButton": "Cancel",
+  "transferPlantsDialogTransferButton": "Transfer",
+  "plantCardStatusActive": "Active",
+  "plantCardStatusPaused": "Paused",
+  "plantCardAge": "Age: {age}",
+  "@plantCardAge": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantCardCanHarvest": "Ready to harvest",
+  "plantCardCell": "Cell {cellNumber}",
+  "@plantCardCell": {
+    "placeholders": {
+      "cellNumber": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantCardNoLocation": "No plant location information yet",
+  "plantCardViewDetail": "View details",
+  "plantCardHarvest": "Harvest",
+  "bedSelectionPageTitle": "Select bed - {gardenName}",
+  "@bedSelectionPageTitle": {
+    "placeholders": {
+      "gardenName": {
+        "type": "Object"
+      }
+    }
+  },
+  "bedSelectionPageErrorTitle": "An error occurred",
+  "bedSelectionPageRetryButton": "Retry",
+  "bedSelectionPageEmptyTitle": "No suitable beds",
+  "bedSelectionPageEmptyMessage": "There are currently no beds suitable for age {age} in this garden.",
+  "@bedSelectionPageEmptyMessage": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "bedSelectionPageAgeLabel": "Age: {age}",
+  "@bedSelectionPageAgeLabel": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "bedSelectionPageCellCount": "{count} cells",
+  "@bedSelectionPageCellCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "blogPageTitle": "Articles about Ngoc Linh Ginseng",
+  "blogPageLoadError": "Unable to load articles: {error}",
+  "@blogPageLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "cartFeeSelectionDialogNoFeeTitle": "Update service fee",
+  "cartFeeSelectionDialogNoFeeContent": "This product has no service fee package.",
+  "cartFeeSelectionDialogCloseButton": "Close",
+  "cartFeeSelectionDialogTitle": "Edit service package",
+  "cartFeeSelectionDialogCareFeeLabel": "Care package:",
+  "cartFeeSelectionDialogInsuranceFeeLabel": "Tree protection package:",
+  "cartFeeSelectionDialogYears": "{count} years",
+  "@cartFeeSelectionDialogYears": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "cartFeeSelectionDialogCancelButton": "Cancel",
+  "cartFeeSelectionDialogUpdateButton": "Update",
+  "phoneLoginPageEnterPhoneNumber": "Please enter your phone number",
+  "phoneLoginPageInvalidPhoneNumber": "Invalid phone number",
+  "phoneLoginPageVerificationFailed": "Verification failed",
+  "phoneLoginPageTooManyRequests": "Too many requests. Please try again later",
+  "phoneLoginPageQuotaExceeded": "SMS limit exceeded. Please try again later",
+  "phoneLoginPageNetworkError": "Network connection error. Please check your internet",
+  "phoneLoginPageVerificationFailedWithReason": "Verification failed: {reason}",
+  "@phoneLoginPageVerificationFailedWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneLoginPageOtpSentToYourPhone": "The IWEFARM OTP code has been sent to your phone number",
+  "phoneLoginPageAuthErrorWithReason": "Authentication error: {reason}",
+  "@phoneLoginPageAuthErrorWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneLoginPageAppNotAuthorized": "The app is not properly configured in the Firebase Console. Please contact support.",
+  "phoneLoginPagePhoneLoginNotConfigured": "Phone number login is not configured. Please use email login instead.",
+  "phoneLoginPageNoticeTitle": "Notice",
+  "phoneLoginPagePhoneLoginUpdatingNotice": "The phone number login feature is being updated.\n\nPlease use email login to continue.",
+  "phoneLoginPageClose": "Close",
+  "phoneLoginPageLoginWithEmail": "Log in with Email",
+  "phoneLoginPageSendOtpError": "Error sending IWEFARM OTP. Please try again.",
+  "phoneLoginPageLoginSuccess": "Login successful!",
+  "phoneLoginPageLoginFailed": "Login failed",
+  "phoneLoginPageAuthenticationErrorWithReason": "Error during authentication: {reason}",
+  "@phoneLoginPageAuthenticationErrorWithReason": {
+    "placeholders": {
+      "reason": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneLoginPageEnterOtp": "Enter IWEFARM OTP code",
+  "phoneLoginPageOtpSentToPhone": "The IWEFARM OTP code has been sent to phone number {phone}",
+  "@phoneLoginPageOtpSentToPhone": {
+    "placeholders": {
+      "phone": {
+        "type": "Object"
+      }
+    }
+  },
+  "phoneLoginPageOtpLabel": "OTP code",
+  "phoneLoginPageOtpHint": "6 digits",
+  "phoneLoginPageCancel": "Cancel",
+  "phoneLoginPageResend": "Resend",
+  "phoneLoginPageEnterSixDigitOtp": "Please enter the 6-digit IWEFARM OTP code",
+  "phoneLoginPageInvalidVerificationSession": "Invalid verification session",
+  "phoneLoginPageConfirm": "Confirm",
+  "phoneLoginPageTitle": "Log in with phone number",
+  "phoneLoginPageInfoText": "We will send an OTP code to verify your phone number",
+  "phoneLoginPagePhoneLabel": "Phone number",
+  "phoneLoginPageSendOtpButton": "Send IWEFARM OTP code",
+  "phoneLoginPageNoteLabel": "Note:",
+  "phoneLoginPageNoteInternational": "• Enter the international phone number including the country code",
+  "phoneLoginPageNoteExample": "• Example: 0912345678, +84912345678, +14155552671",
+  "loginPagePleaseFillAllFields": "Please fill in all fields.",
+  "loginPageLoginSuccess": "Login successful!",
+  "loginPageLoginFailedTryAgain": "Login failed. Please try again.",
+  "loginPageErrorOccurredTryAgain": "An error occurred. Please try again.",
+  "loginPageGoogleSignInFailed": "Unable to sign in with Google. Please try again.",
+  "loginPageAppleSignInFailed": "Unable to sign in with Apple. Please try again.",
+  "loginPageInvalidPhoneNumber": "Invalid phone number",
+  "loginPageCannotSendOtp": "Unable to send the IWEFARM OTP code. Please try again.",
+  "loginPageTooManyRequests": "Too many requests. Please try again later",
+  "loginPageOtpSentToPhone": "The IWEFARM OTP code has been sent to your phone number",
+  "loginPageErrorSendingOtp": "Error sending the IWEFARM OTP. Please try again.",
+  "loginPagePleaseSendOtpFirst": "Please send the OTP code first",
+  "loginPagePleaseEnter6DigitOtp": "Please enter the 6-digit IWEFARM OTP code",
+  "loginPageLoginFailed": "Login failed",
+  "loginPageOtpInvalidOrExpired": "The IWEFARM OTP code is invalid or has expired",
+  "loginPagePhoneTab": "Phone number",
+  "loginPageInvalidEmailFormat": "Email format is invalid",
+  "loginPagePasswordLabel": "Password",
+  "loginPageForgotPassword": "Forgot password?",
+  "loginPageLoginButton": "Log in",
+  "loginPagePasswordRequired": "Please enter your password",
+  "loginPageLoginWithPassword": "Password",
+  "loginPageLoginWithOtp": "OTP",
+  "setPasswordPromptTitle": "Set a login password",
+  "setPasswordPromptDesc": "Set a password so next time you can log in with your phone number and password, no OTP needed.",
+  "setPasswordPromptSubmit": "Set password",
+  "setPasswordPromptLater": "Later",
+  "loginPagePhoneNumberLabel": "Phone number",
+  "loginPageOtpLabel": "OTP code",
+  "loginPageSendOtpButton": "Send IWEFARM OTP code",
+  "loginPageResendOtp": "Resend OTP code",
+  "loginPageOr": "Or",
+  "loginPageContinueWithGoogle": "Continue with Google",
+  "loginPageContinueWithApple": "Continue with Apple",
+  "loginPageNoAccountYet": "Don't have an account? ",
+  "loginPageRegister": "Sign up",
+  "loginPageWelcomeBack": "Hello, welcome back!",
+  "loginPageSignInToContinue": "Sign in to continue",
+  "inviteFriendsPageTitle": "Invite Friends",
+  "inviteFriendsPageNoReferralCodeToShare": "No referral code found to share",
+  "inviteFriendsPageShareDownloadWithCode": "📱 Download the app and use invite code: {code}",
+  "@inviteFriendsPageShareDownloadWithCode": {
+    "placeholders": {
+      "code": {
+        "type": "Object"
+      }
+    }
+  },
+  "inviteFriendsPageShareDownloadLink": "🔗 Download link: {url}",
+  "@inviteFriendsPageShareDownloadLink": {
+    "placeholders": {
+      "url": {
+        "type": "Object"
+      }
+    }
+  },
+  "inviteFriendsPageShareSubject": "Invitation to join {appName}",
+  "@inviteFriendsPageShareSubject": {
+    "placeholders": {
+      "appName": {
+        "type": "Object"
+      }
+    }
+  },
+  "inviteFriendsPageLoadError": "Unable to load referral code",
+  "inviteFriendsPagePleaseTryAgainLater": "Please try again later.",
+  "inviteFriendsPageRetry": "Retry",
+  "inviteFriendsPageShareTitleDefault": "Invite friends and experience together",
+  "inviteFriendsPageShareDescriptionDefault": "Referral reward details: the invited person receives a purchase discount.",
+  "inviteFriendsPageInviteCodeLabel": "Invite Code",
+  "inviteFriendsPageNoReferralCode": "No referral code yet",
+  "inviteFriendsPageCopiedInviteCode": "Invite code copied",
+  "inviteFriendsPageInviteLinkLabel": "Invite Link",
+  "inviteFriendsPageCopiedInviteLink": "Invite link copied",
+  "inviteFriendsPageQrSaved": "QR code saved",
+  "inviteFriendsPageQrSaveFailed": "Could not save the QR code. Please try again.",
+  "inviteFriendsPageSaveQr": "Save QR Code",
+  "productPageTitle": "All Plants",
+  "productPageLoadError": "Unable to load products. Please try again.",
+  "productPageAgeTitle": "{age}-year-old plants",
+  "@productPageAgeTitle": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "productPagePullToLoad": "Pull up to load more",
+  "productPageLoadFailedRetry": "Load failed! Tap to retry",
+  "productPageReleaseToLoad": "Release to load more",
+  "productPageNoMoreData": "No more data",
+  "productPageEmpty": "No products available",
+  "productPageAgeYears": "{age} years old",
+  "@productPageAgeYears": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "featuredGinsengProductsSectionLoadError": "Unable to load featured products. Please try again.",
+  "featuredGinsengProductsSectionTitle": "Featured products",
+  "featuredGinsengProductsSectionEmpty": "No products available",
+  "featuredGinsengProductsSectionSoldCount": "Sold: {count}",
+  "@featuredGinsengProductsSectionSoldCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "conversationsPageTitle": "Messages",
+  "conversationsPageRetry": "Retry",
+  "conversationsPageQuickContacts": "Quick contacts",
+  "conversationsPageLoadError": "An error occurred while loading the conversation list: {error}",
+  "@conversationsPageLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "productDetailPageQrTitle": "Product QR code",
+  "productDetailPageQrScanHint": "Scan the code to view product details on the web",
+  "productDetailPageSaving": "Saving...",
+  "productDetailPageDownload": "Download",
+  "productDetailPageShare": "Share",
+  "productDetailPageQrNotReady": "QR code not ready",
+  "productDetailPageQrGenerationFailed": "Unable to generate an identifying QR code for this product. Pull down to try reloading.",
+  "productDetailPageQrLoadFailed": "Unable to load QR code",
+  "productDetailPageQrSaved": "QR code saved to: {fileName}",
+  "@productDetailPageQrSaved": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "productDetailPageQrSaveError": "Error saving QR code: {error}",
+  "@productDetailPageQrSaveError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "productDetailPageQrShareFailed": "Unable to share QR code",
+  "productDetailPageQrShareText": "Product QR code: {name}",
+  "@productDetailPageQrShareText": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "productDetailPageQrShareError": "Error sharing QR code: {error}",
+  "@productDetailPageQrShareError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "productDetailPageCareHistoryTitle": "Care history",
+  "productDetailPageEnterQuantityTitle": "Enter quantity",
+  "productDetailPageEnterQuantityHint": "Enter quantity",
+  "productDetailPageRemainingStock": "{count} left",
+  "@productDetailPageRemainingStock": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "productDetailPageCancel": "Cancel",
+  "productDetailPageConfirm": "Confirm",
+  "productDetailPageDescriptionTitle": "Product description",
+  "productDetailPageTreeAge": "Tree age",
+  "productDetailPageAgeYears": "{count} years",
+  "@productDetailPageAgeYears": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "productDetailPageRemainingTrees": "Trees remaining",
+  "productDetailPageGarden": "Garden",
+  "productDetailPageBed": "Bed",
+  "productDetailPageCell": "Cell",
+  "productDetailPageStatus": "Status",
+  "productDetailPagePlantingDate": "Planting date",
+  "productDetailPageLoginRequiredTitle": "Login required",
+  "productDetailPageLoginRequiredMessage": "You need to log in to purchase products.",
+  "productDetailPageCancel2": "Cancel",
+  "productDetailPageLogin": "Log in",
+  "productDetailPageSelectCarePackage": "Please select a care package before continuing",
+  "productDetailPageSelectInsurancePackage": "Please select a tree protection package before continuing",
+  "productDetailPageBuyNow": "Buy now",
+  "productDetailPageOutOfStock": "Out of stock",
+  "productDetailPageNoDescription": "No description",
+  "productDetailPageCollapse": "Collapse",
+  "productDetailPageShowMore": "Show more",
+  "ordersScreenTitle": "My Orders",
+  "ordersScreenLoadError": "Error loading orders: {error}",
+  "@ordersScreenLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "ordersScreenEmpty": "No orders yet",
+  "ordersScreenTypePlant": "Plants",
+  "ordersScreenTypeProcessed": "Processed products",
+  "ordersScreenViewMoreItems": "View {count} more products",
+  "@ordersScreenViewMoreItems": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "ordersScreenItemCount": "{count} products",
+  "@ordersScreenItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "ordersScreenTotalLabel": "Total: ",
+  "ordersScreenProductFallback": "Product",
+  "ordersScreenDetailLoadError": "Could not load the latest details: {error}",
+  "@ordersScreenDetailLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "ordersScreenDetailTitle": "Order details",
+  "ordersScreenGrandTotal": "Grand total:",
+  "ordersScreenPayNowBankTransfer": "Pay now (bank transfer)",
+  "ordersScreenBankTransferTitle": "Bank transfer payment",
+  "ordersScreenPaymentCreateFailed": "Could not create the payment.",
+  "ordersScreenPaymentError": "Payment error: {error}",
+  "@ordersScreenPaymentError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "ordersScreenStatusPaid": "Paid",
+  "ordersScreenStatusPending": "Awaiting payment",
+  "ordersScreenStatusCancelled": "Cancelled",
+  "ordersScreenStatusProcessing": "Processing",
+  "ordersScreenDeliveryPreparing": "Preparing",
+  "ordersScreenDeliveryShipping": "Shipping",
+  "ordersScreenDeliveryDelivered": "Delivered",
+  "ordersScreenDeliveryCancelled": "Delivery cancelled",
+  "ordersScreenDeliveryNotUpdated": "Not updated",
+  "ordersScreenDeliveryLabel": "Delivery",
+  "orderTermsConfirmationCannotOpenContract": "Unable to open the contract content",
+  "orderTermsConfirmationAgreement": "I have read and agree to the terms of use and the contract for purchasing, consigning, and caring for Ngoc Linh Ginseng plants.",
+  "orderTermsConfirmationTermsOfUseTitle": "Terms of use",
+  "orderTermsConfirmationTermsOfUseBody": "Customers should check their order information, delivery address, and service fees, and are responsible for the information provided when placing an order.",
+  "orderTermsConfirmationOpenTermsOfUse": "Open terms of use",
+  "orderTermsConfirmationContractTitle": "Plant purchase contract",
+  "orderTermsConfirmationContractBody": "The contract for purchasing, consigning, and caring for Ngoc Linh Ginseng plants applies to plant orders and accompanying services.",
+  "orderTermsConfirmationOpenContract": "Open plant purchase contract",
+  "orderSuccessPageTitle": "Order details",
+  "orderSuccessPagePinTitle": "Confirm payment",
+  "orderSuccessPagePinMessage": "Enter your PIN to confirm payment with points ({count} attempts left)",
+  "@orderSuccessPagePinMessage": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPagePinConfirm": "Confirm",
+  "orderSuccessPagePinLockedOut": "You have entered the wrong PIN 5 times. Please try again in 30 minutes.",
+  "orderSuccessPagePinIncorrect": "Incorrect PIN. {count} attempts left.",
+  "@orderSuccessPagePinIncorrect": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPageThankYouCheck": "Thank you — we will verify the transaction and update the status.",
+  "orderSuccessPagePaymentSuccess": "Payment successful",
+  "orderSuccessPagePaymentFailed": "Payment failed",
+  "orderSuccessPagePaymentFailedDetail": "Payment failed: {error}",
+  "@orderSuccessPagePaymentFailedDetail": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPageCancelSuccess": "Order cancelled successfully",
+  "orderSuccessPageCancelFailed": "Failed to cancel order",
+  "orderSuccessPageCancelFailedDetail": "Failed to cancel order: {error}",
+  "@orderSuccessPageCancelFailedDetail": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPageCancelTitle": "Cancel order",
+  "orderSuccessPageCancelConfirm": "Are you sure you want to cancel this order?",
+  "orderSuccessPageNo": "No",
+  "orderSuccessPageTransferRecorded": "Transfer recorded. The order will be updated after admin confirmation.",
+  "orderSuccessPageError": "An error occurred",
+  "orderSuccessPageRetry": "Retry",
+  "orderSuccessPageNotFound": "Order not found",
+  "orderSuccessPageOrderPlaced": "Order placed successfully!",
+  "orderSuccessPageOrderCancelledHeader": "Order cancelled",
+  "orderSuccessPageOrderCode": "Order code: #{id}",
+  "@orderSuccessPageOrderCode": {
+    "placeholders": {
+      "id": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPageOrderInfo": "Order information",
+  "orderSuccessPageCustomer": "Customer:",
+  "orderSuccessPagePhone": "Phone number:",
+  "orderSuccessPageEmail": "Email:",
+  "orderSuccessPageShippingAddress": "Shipping address:",
+  "orderSuccessPageDeliveryStatus": "Delivery status:",
+  "orderSuccessPageShippingFee": "Shipping fee:",
+  "orderSuccessPageNote": "Note:",
+  "orderSuccessPageOrderDate": "Order date:",
+  "orderSuccessPageUnknown": "Unknown",
+  "orderSuccessPageProductsOrdered": "Products ordered",
+  "orderSuccessPageSubtotal": "Subtotal:",
+  "orderSuccessPageVatProduct": "Product VAT ({percent}%):",
+  "@orderSuccessPageVatProduct": {
+    "placeholders": {
+      "percent": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPageVatPlant": "Plant VAT ({percent}%):",
+  "@orderSuccessPageVatPlant": {
+    "placeholders": {
+      "percent": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPageCampaignDiscount": "Free plant discount:",
+  "orderSuccessPageTotal": "Total:",
+  "orderSuccessPageOrderCancelled": "This order has been cancelled",
+  "orderSuccessPageOrderPaid": "✅ This order has been paid successfully",
+  "orderSuccessPagePendingAdminConfirm": "⏳ Waiting for payment confirmation from admin",
+  "orderSuccessPagePay": "Pay",
+  "orderSuccessPagePayTodayWarning": "Please pay within the day. The order will be auto-cancelled after the day ends.",
+  "orderSuccessPageNoPermission": "You do not have permission to view this order.",
+  "qrPaymentDialogCopied": "Copied {label}",
+  "@qrPaymentDialogCopied": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "qrPaymentDialogRedirectNotice": "You will be redirected to a secure payment gateway to complete the transaction.",
+  "qrPaymentDialogCannotOpenLink": "Unable to open the payment link.",
+  "qrPaymentDialogPayOnline": "Pay online",
+  "qrPaymentDialogTestPaymentSuccess": "✅ Test payment successful!",
+  "qrPaymentDialogError": "Error",
+  "qrPaymentDialogTestPayment": "Test payment",
+  "qrPaymentDialogBank": "Bank",
+  "qrPaymentDialogAccountNumber": "Account number",
+  "qrPaymentDialogAccountNumberLabel": "account number",
+  "qrPaymentDialogAccountHolder": "Account holder",
+  "qrPaymentDialogAmount": "Amount",
+  "qrPaymentDialogAmountLabel": "amount",
+  "qrPaymentDialogContent": "Content",
+  "qrPaymentDialogTransferContentLabel": "transfer content",
+  "qrPaymentDialogClose": "Close",
+  "qrPaymentDialogTransferred": "I have transferred",
+  "plantTransferHistoryScreenLoadError": "Failed to load history: {error}",
+  "@plantTransferHistoryScreenLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantTransferHistoryScreenTitle": "Plant Transfer History",
+  "plantTransferHistoryScreenEmpty": "No transfer history yet",
+  "plantTransferHistoryScreenPullToLoadMore": "Pull up to load more",
+  "plantTransferHistoryScreenLoadFailed": "Load failed! Tap to retry",
+  "plantTransferHistoryScreenReleaseToLoadMore": "Release to load more",
+  "plantTransferHistoryScreenNoMoreData": "No more data",
+  "plantPreOrderPageInsufficientPointsSwitched": "Your point balance is insufficient for this order, switched to {method}.",
+  "@plantPreOrderPageInsufficientPointsSwitched": {
+    "placeholders": {
+      "method": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantPreOrderPageLoadPaymentMethodsError": "Error loading payment methods: {error}",
+  "@plantPreOrderPageLoadPaymentMethodsError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantPreOrderPageMustAgreeContract": "Please read and agree to the contract before placing your order",
+  "plantPreOrderPageSelectPaymentMethod": "Please select a payment method",
+  "plantPreOrderPageInsufficientPointsChooseOther": "Insufficient point balance, please choose another payment method.",
+  "plantPreOrderPagePinDialogTitle": "Confirm payment",
+  "plantPreOrderPagePinDialogMessage": "Enter your PIN to confirm payment with points",
+  "plantPreOrderPageConfirm": "Confirm",
+  "plantPreOrderPageIncorrectPin": "Incorrect PIN. Please try again.",
+  "plantPreOrderPagePinVerifyFailed": "Unable to verify PIN. Please try again.",
+  "plantPreOrderPagePaymentFailed": "Payment failed",
+  "plantPreOrderPageOrderError": "Error placing order: {error}",
+  "@plantPreOrderPageOrderError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantPreOrderPageTitleReceiveTree": "Confirm tree pickup",
+  "plantPreOrderPageTitlePurchase": "Confirm purchase",
+  "plantPreOrderPageProductInfo": "Product information",
+  "plantPreOrderPageQuantity": "Quantity: {count}",
+  "@plantPreOrderPageQuantity": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantPreOrderPageGiftedTreePrice": "Gifted tree price",
+  "plantPreOrderPageVatPlant": "Tree VAT ({percent}%):",
+  "@plantPreOrderPageVatPlant": {
+    "placeholders": {
+      "percent": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantPreOrderPageGinsengDiscount": "1-year ginseng tree discount:",
+  "plantPreOrderPageSelectAllPackagesForOffer": "Please select both the care and tree protection packages to apply the offer.",
+  "plantPreOrderPageTotal": "Total:",
+  "plantPreOrderPageSelectedFeePackages": "Selected fee packages",
+  "plantPreOrderPageChange": "Change",
+  "plantPreOrderPageCarePackage": "Care package",
+  "plantPreOrderPageProtectionPackage": "Tree protection package",
+  "plantPreOrderPageNoFeePackageSelected": "No fee package selected",
+  "plantPreOrderPagePaymentMethod": "Payment method",
+  "plantPreOrderPageNoPaymentMethod": "No payment method available",
+  "plantPreOrderPageSelectPaymentMethodHint": "Select a payment method",
+  "plantPreOrderPageNotEnoughPoints": "Not enough points",
+  "plantPreOrderPageInsufficientPointsForOrder": "Insufficient point balance to pay for this order.",
+  "plantPreOrderPagePointBalanceInsufficientWarning": "Your current point balance is insufficient for this order. Please choose another payment method.",
+  "plantPreOrderPagePayWithinDay": "Please pay within the day. The order will be automatically cancelled after the day ends.",
+  "plantPreOrderPageCurrentWalletBalance": "Current wallet balance",
+  "plantPreOrderPageLoading": "Loading...",
+  "plantPreOrderPageBalanceInsufficientForOrder": "Insufficient balance to pay for this order.",
+  "plantPreOrderPageReceiveTreeButton": "Receive tree",
+  "plantPreOrderPagePayButton": "Pay",
+  "plantPreOrderPagePickupNote": "This is an order to buy trees planted at the garden. You will receive the trees directly at the garden after successful payment.",
+  "plantPreOrderPageSelectFeePackageTitle": "Select fee package",
+  "plantPreOrderPageCancel": "Cancel",
+  "pinPageAppBarTitle": "PIN setup",
+  "pinPageCreateTitle": "Create new PIN",
+  "pinPageEnterPinDigits": "Enter PIN ({count} digits)",
+  "@pinPageEnterPinDigits": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageContinueButton": "Continue",
+  "pinPageConfirmTitle": "Confirm PIN",
+  "pinPageReenterPin": "Re-enter PIN",
+  "pinPageCreatePinButton": "Create PIN",
+  "pinPageConfirmMismatch": "Confirmation PIN does not match",
+  "pinPageCreateSuccess": "PIN created successfully!",
+  "pinPageErrorPrefix": "Error: {error}",
+  "@pinPageErrorPrefix": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageLoadError": "Unable to load PIN information",
+  "pinPageRetryButton": "Retry",
+  "pinPageChangeTitle": "Change PIN",
+  "pinPageEnterCurrentPinRemaining": "Enter current PIN ({count} attempts left)",
+  "@pinPageEnterCurrentPinRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageTooManyAttempts": "You have entered the wrong PIN 5 times. Please try again later.",
+  "pinPageCurrentPinIncorrectRemaining": "Current PIN is incorrect. {count} attempts left.",
+  "@pinPageCurrentPinIncorrectRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPagePinIncorrectRemaining": "Incorrect PIN. {count} attempts left.",
+  "@pinPagePinIncorrectRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageNewPinTitle": "New PIN",
+  "pinPageEnterNewPinDigits": "Enter new PIN ({count} digits)",
+  "@pinPageEnterNewPinDigits": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageConfirmNewPinTitle": "Confirm new PIN",
+  "pinPageReenterNewPin": "Re-enter new PIN",
+  "pinPageConfirmButton": "Confirm",
+  "pinPageNewPinMismatch": "New PIN and confirmation do not match",
+  "pinPageChangeSuccess": "PIN changed successfully!",
+  "pinPageRemoveTitle": "Remove PIN",
+  "pinPageRemoveConfirmContent": "Are you sure you want to remove your PIN? This will lower your account security.",
+  "pinPageCancelButton": "Cancel",
+  "pinPageRemoveConfirmTitle": "Confirm PIN removal",
+  "pinPageEnterCurrentPinToRemoveRemaining": "Enter current PIN to confirm ({count} attempts left)",
+  "@pinPageEnterCurrentPinToRemoveRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageRemoveSuccess": "PIN removed successfully!",
+  "pinPageDisableTitle": "Disable PIN",
+  "pinPageEnterPinToDisableRemaining": "Enter PIN to confirm disabling security ({count} attempts left)",
+  "@pinPageEnterPinToDisableRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageDisableSuccess": "PIN disabled!",
+  "pinPageDisableFailed": "Unable to disable PIN. Please try again.",
+  "pinPageEnableSuccess": "PIN enabled!",
+  "pinPageEnableFailed": "Unable to enable PIN. Please try again.",
+  "pinPageSetupDescription": "A {count}-digit PIN to protect your account",
+  "@pinPageSetupDescription": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageHasPinTitle": "You already have a PIN",
+  "pinPageHasPinDescription": "Your PIN has been set up and is ready to use.",
+  "pinPageToggleLabel": "Enable PIN",
+  "pinPageStatusOn": "PIN is on",
+  "pinPageStatusOff": "PIN is off",
+  "pinPageChangeButton": "Change PIN",
+  "pinPageRemoveButton": "Remove PIN",
+  "plantsScreenTitle": "My Plants",
+  "plantsScreenTitleWithAge": "{age}-year-old plants",
+  "@plantsScreenTitleWithAge": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantsScreenLoadError": "Failed to load plant list: {error}",
+  "@plantsScreenLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantsScreenSelectAtLeastOne": "Please select at least one plant to transfer",
+  "plantsScreenTransferSuccessMessage": "Successfully transferred {count} plants!",
+  "@plantsScreenTransferSuccessMessage": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantsScreenTransferSuccessTitle": "Transfer successful",
+  "plantsScreenTransferSuccessDetail": "Transferred {count} plants to the recipient.",
+  "@plantsScreenTransferSuccessDetail": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantsScreenDoneButton": "Done",
+  "plantsScreenTransferError": "Failed to transfer plants: {error}",
+  "@plantsScreenTransferError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantsScreenTransactionHistoryTooltip": "Transaction history",
+  "plantsScreenDeselectAll": "Deselect",
+  "plantsScreenSelectAll": "Select all",
+  "plantsScreenEmptyState": "No plants yet",
+  "plantsScreenSelectedCount": "{count} plants selected",
+  "@plantsScreenSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantsScreenTransferButton": "Transfer plants",
+  "readOnlyFieldsPersonalInfoTitle": "Personal Information",
+  "readOnlyFieldsEmailLabel": "Email",
+  "readOnlyFieldsPhoneLabel": "Phone Number",
+  "readOnlyFieldsGenderLabel": "Gender",
+  "readOnlyFieldsDateOfBirthLabel": "Date of Birth",
+  "readOnlyFieldsBioLabel": "Bio",
+  "readOnlyFieldsAddressTitle": "Address",
+  "readOnlyFieldsNoAddress": "No addresses yet",
+  "readOnlyFieldsAddAddress": "Add Address",
+  "readOnlyFieldsAccountInfoTitle": "Account Information",
+  "readOnlyFieldsReferralCodeLabel": "Referral Code",
+  "readOnlyFieldsRoleLabel": "Role",
+  "readOnlyFieldsCreatedAtLabel": "Created Date",
+  "editableFieldsFullName": "Full name",
+  "editableFieldsNameRequired": "Please enter your full name",
+  "editableFieldsPhone": "Phone number",
+  "editableFieldsBio": "Bio",
+  "editableFieldsGender": "Gender",
+  "editableFieldsGenderMale": "Male",
+  "editableFieldsGenderFemale": "Female",
+  "editableFieldsGenderOther": "Other",
+  "editableFieldsBirthday": "Date of birth",
+  "editableFieldsSelectBirthday": "Select date of birth",
+  "editableFieldsAddress": "Address",
+  "editableFieldsManage": "Manage",
+  "editableFieldsNoAddress": "No address yet",
+  "editableFieldsMoreAddresses": "(+{count} other addresses)",
+  "@editableFieldsMoreAddresses": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "bankingPageTitle": "Bank Management",
+  "bankingPageDeleteConfirmTitle": "Confirm deletion",
+  "bankingPageDeleteConfirmMessage": "Are you sure you want to delete the account {name}?",
+  "@bankingPageDeleteConfirmMessage": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "bankingPageCancel": "Cancel",
+  "bankingPageDelete": "Delete",
+  "bankingPageDeleteSuccess": "Bank account deleted successfully",
+  "bankingPageDeleteFailed": "Could not delete the bank account. Please try again.",
+  "bankingPageLoadError": "Could not load the bank list",
+  "bankingPageRetry": "Retry",
+  "bankingPageEmptyTitle": "No bank accounts yet",
+  "bankingPageEmptySubtitle": "Add a bank account for easy payments",
+  "bankingPageAddAccount": "Add account",
+  "downlineUsersPageTitle": "Invited Users",
+  "downlineUsersPageListModeTooltip": "List view",
+  "downlineUsersPageTreeModeTooltip": "Tree view",
+  "downlineUsersPageLoadError": "Unable to load data: {error}",
+  "@downlineUsersPageLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "downlineUsersPageGenericError": "An error occurred",
+  "downlineUsersPageRetryButton": "Retry",
+  "downlineUsersPageEmptyTitle": "No users yet",
+  "downlineUsersPageEmptySubtitle": "You haven't invited anyone to join yet",
+  "downlineUsersPageStatisticsTitle": "Statistics",
+  "downlineUsersPageStatTotal": "Total",
+  "downlineUsersPageStatLevels": "Levels",
+  "downlineUsersPageLevelDistribution": "Distribution by level:",
+  "downlineUsersPageLevelRowLabel": "Level {level}:",
+  "@downlineUsersPageLevelRowLabel": {
+    "placeholders": {
+      "level": {
+        "type": "Object"
+      }
+    }
+  },
+  "downlineUsersPagePeopleCount": "{count} people",
+  "@downlineUsersPagePeopleCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "downlineUsersPageTreeViewTitle": "Tree view",
+  "downlineUsersPageLevelBadge": "Level {level}",
+  "@downlineUsersPageLevelBadge": {
+    "placeholders": {
+      "level": {
+        "type": "Object"
+      }
+    }
+  },
+  "downlineUsersPageLevelWithCount": "Level {level} ({count})",
+  "@downlineUsersPageLevelWithCount": {
+    "placeholders": {
+      "level": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "downlineUsersPageJoinedAt": "Joined: {date}",
+  "@downlineUsersPageJoinedAt": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "paymentUploadSuccessPageTitle": "Complete",
+  "paymentUploadSuccessPageUploadedMessage": "Transfer image uploaded",
+  "paymentUploadSuccessPageWaitSellerMessage": "Wait for the seller to confirm the transaction.",
+  "paymentUploadSuccessPageBackButton": "Go back",
+  "profilePageLoginToViewProfile": "Log in to view your profile",
+  "profilePageLoginRequiredDescription": "You need to log in to access your personal information and other features",
+  "profilePageLoginNow": "Log in now",
+  "profilePageSectionAssets": "Assets",
+  "profilePagePointsWallet": "Points Wallet",
+  "profilePagePointsWalletSubtitle": "Your wallet balance and transactions",
+  "profilePagePlants": "Plants",
+  "profilePagePlantsSubtitle": "List of your plants",
+  "profilePageSectionAccount": "Account",
+  "profilePagePersonalInfo": "Personal Information",
+  "profilePagePersonalInfoSubtitle": "View and update your personal information",
+  "profilePageChangePassword": "Change Password",
+  "profilePageChangePasswordSubtitle": "Change your account password",
+  "profilePageBankAccount": "Bank Account",
+  "profilePageBankAccountSubtitle": "Manage your bank accounts",
+  "profilePageIdDocuments": "ID Documents",
+  "profilePageIdDocumentsSubtitle": "Manage your ID documents",
+  "profilePageOrders": "Orders",
+  "profilePageOrdersSubtitle": "Manage your orders",
+  "profilePageSectionCommunity": "Community",
+  "profilePageConsignment": "Plant Trading",
+  "profilePageConsignmentSubtitle": "Buy and sell ginseng plants directly",
+  "profilePageInvitedFriends": "Invited Friends",
+  "profilePageInvitedFriendsSubtitle": "View the users you invited and the users they invited",
+  "profilePageSectionSecurity": "Security",
+  "profilePageSetupPin": "Set up PIN",
+  "profilePageSetupPinSubtitle": "Set up a PIN for your account",
+  "profilePageSectionPolicySupport": "Policies and Support",
+  "profilePageTermsOfUse": "Terms of Use",
+  "profilePageTermsOfUseSubtitle": "Terms of service usage",
+  "profilePagePrivacyPolicy": "Privacy Policy",
+  "profilePagePrivacyPolicySubtitle": "Information privacy policy",
+  "profilePageSectionDangerZone": "Danger Zone",
+  "profilePageDeleteAccount": "Delete Account",
+  "profilePageDeleteAccountSubtitle": "Permanently delete your account",
+  "profilePageDeleteAccountConfirmInstruction": "To confirm, type \"đồng ý\" in the box below and tap Delete.",
+  "profilePageDeleteAccountConfirmHint": "Type đồng ý to confirm",
+  "profilePageCancel": "Cancel",
+  "profilePageDelete": "Delete",
+  "profilePageDeleteAccountFailed": "Failed to delete account. Please try again later.",
+  "profilePageLogout": "Log Out",
+  "profilePageLogoutDialogTitle": "Log out",
+  "profilePageLogoutConfirm": "Are you sure you want to log out?",
+  "profilePageLogoutFailed": "Logout failed: {error}",
+  "@profilePageLogoutFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "buyOrdersTabEmpty": "You don't have any buy orders yet",
+  "buyOrdersTabDetailTitle": "Buy Order Details",
+  "buyOrdersTabPriceLabel": "Price",
+  "buyOrdersTabQuantityLabel": "Quantity",
+  "buyOrdersTabStatusLabel": "Status",
+  "buyOrdersTabTransferDateLabel": "Transfer Date",
+  "buyOrdersTabTransactionCodeLabel": "Transaction Code",
+  "buyOrdersTabTransferImageLabel": "Transfer Image:",
+  "buyOrdersTabUploadProofButton": "Upload Transfer Image",
+  "buyOrdersTabComplaintButton": "File a Complaint",
+  "buyOrdersTabAlreadyComplained": "You have already filed a complaint",
+  "buyOrdersTabNoImageSelected": "No image selected",
+  "buyOrdersTabUploadProofSuccess": "Transfer image uploaded successfully!",
+  "buyOrdersTabUploadProofFailed": "Upload failed. Please try again.",
+  "buyOrdersTabComplaintConfirmTitle": "Confirm Complaint",
+  "buyOrdersTabComplaintConfirmMessage": "The seller needs time to confirm the transaction. If a long time has passed and they still haven't confirmed the transfer, please tap Continue.",
+  "buyOrdersTabContinueButton": "Continue",
+  "buyOrdersTabComplaintReasonTitle": "Complaint about Transaction",
+  "buyOrdersTabComplaintReasonPrompt": "Please enter the reason for your complaint:",
+  "buyOrdersTabComplaintReasonHint": "Enter the reason for your complaint...",
+  "buyOrdersTabSubmitComplaintButton": "Submit Complaint",
+  "buyOrdersTabCancelButton": "Cancel",
+  "buyOrdersTabComplaintReasonRequired": "Please enter the reason for your complaint",
+  "buyOrdersTabComplaintSubmitSuccess": "Complaint submitted successfully!",
+  "buyOrdersTabComplaintSubmitFailed": "Failed to submit complaint. Please try again.",
+  "createSellOrderPageTitle": "Create sell order",
+  "createSellOrderPageBirthDate": "Birth date",
+  "createSellOrderPageDays": "days old",
+  "createSellOrderPageCareExpiry": "Care package expiry",
+  "createSellOrderPageProtectExpiry": "Protection package expiry",
+  "createSellOrderPageListedToday": "Today's listed price (plant + care fees)",
+  "createSellOrderPageResaleStandard": "Standard resale price",
+  "createSellOrderPageResaleBreakdown": "= tree price by age {age} đ + remaining care & protection fee {fee} đ",
+  "@createSellOrderPageResaleBreakdown": {
+    "placeholders": {
+      "age": {},
+      "fee": {}
+    }
+  },
+  "createSellOrderPageResaleBandHint": "Allowed price: {min} – {max} đ (±10% around standard)",
+  "@createSellOrderPageResaleBandHint": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "createSellOrderPagePctListed": "Listed price",
+  "createSellOrderPageCellLabel": "Cell {number}",
+  "@createSellOrderPageCellLabel": {
+    "placeholders": {
+      "number": {
+        "type": "Object"
+      }
+    }
+  },
+  "createSellOrderPageNoLocation": "No location assigned",
+  "createSellOrderPageServiceCare": "Care",
+  "createSellOrderPageServiceInsurance": "Protection",
+  "createSellOrderPageServiceCancelled": "{service}: Cancelled",
+  "@createSellOrderPageServiceCancelled": {
+    "placeholders": {
+      "service": {
+        "type": "Object"
+      }
+    }
+  },
+  "createSellOrderPageServiceExpired": "{service}: Expired",
+  "@createSellOrderPageServiceExpired": {
+    "placeholders": {
+      "service": {
+        "type": "Object"
+      }
+    }
+  },
+  "createSellOrderPageServiceDaysLeft": "{service}: {days} days left",
+  "@createSellOrderPageServiceDaysLeft": {
+    "placeholders": {
+      "service": {
+        "type": "Object"
+      },
+      "days": {
+        "type": "Object"
+      }
+    }
+  },
+  "createSellOrderPageSelectPlantError": "Please select a plant",
+  "createSellOrderPageSelectPaymentError": "Please select at least 1 payment method",
+  "createSellOrderPageCreateSuccess": "Sell order created successfully (id: {id})",
+  "@createSellOrderPageCreateSuccess": {
+    "placeholders": {
+      "id": {
+        "type": "Object"
+      }
+    }
+  },
+  "createSellOrderPageCreateFailed": "Failed to create sell order",
+  "createSellOrderPageSelectPlantHint": "Select your plant",
+  "createSellOrderPageNoName": "No name",
+  "createSellOrderPagePlantAge": "{age} years old",
+  "@createSellOrderPagePlantAge": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "createSellOrderPagePriceLabel": "Selling price",
+  "createSellOrderPagePriceRequired": "Enter price",
+  "createSellOrderPageTradingTimeLabel": "Trading time (minutes)",
+  "createSellOrderPagePaymentMethodTitle": "Choose the payment method you want to trade with",
+  "createSellOrderPagePointMethod": "Points",
+  "createSellOrderPageBankingMethod": "Bank transfer",
+  "createSellOrderPageNoBankWarning": "You have not added your bank account information yet.",
+  "createSellOrderPageSelectBankLabel": "Select bank",
+  "createSellOrderPageSubmitButton": "Create sell order",
+  "processedProductPageLoadError": "Unable to load products. Please try again.",
+  "processedProductPageGenericError": "An error occurred: {error}",
+  "@processedProductPageGenericError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "processedProductPageLoginRequiredTitle": "Login required",
+  "processedProductPageLoginRequiredContent": "You need to log in to purchase products.",
+  "processedProductPageCancel": "Cancel",
+  "processedProductPageLogin": "Log in",
+  "processedProductPageCartFetchError": "Unable to fetch cart information",
+  "processedProductPageTitle": "All products",
+  "processedProductPageSearchHint": "Search products...",
+  "processedProductPagePullToLoad": "Pull up to load more",
+  "processedProductPageLoadFailed": "Load failed! Tap to retry",
+  "processedProductPageReleaseToLoad": "Release to load more",
+  "processedProductPageNoMoreData": "No more data",
+  "processedProductPageEmpty": "No products",
+  "processedProductPageSoldCount": "Sold {count}",
+  "@processedProductPageSoldCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "processedProductPageBuyNow": "Buy now",
+  "processedProductPageFeatured": "Featured",
+  "navHome": "Home",
+  "navGrowGinseng": "Grow Ginseng",
+  "navStore": "Store",
+  "navPromotion": "Promotions",
+  "navAccount": "Account",
+  "selectPlantPageTitle": "Select my plant",
+  "selectPlantPageSearchHint": "Search plants...",
+  "selectPlantPageNoPlants": "You don't have any plants yet",
+  "selectPlantPageNoMatch": "No matching plants found",
+  "transferScreenVerifyRecipientFirst": "Please search and verify the recipient first",
+  "transferScreenInvalidAmount": "Invalid amount",
+  "transferScreenConfirmTransfer": "Confirm points transfer",
+  "transferScreenPinConfirmMessage": "Enter your PIN to confirm the points transfer",
+  "transferScreenRecipientNotIdentified": "Could not identify the recipient",
+  "transferScreenTransferError": "Transfer error: {error}",
+  "@transferScreenTransferError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "transferScreenRecipientHint": "Enter recipient's email or phone number",
+  "transferScreenPointsUnit": "points",
+  "transferScreenEnterAmount": "Please enter an amount",
+  "transferScreenMessageLabel": "Message (optional)",
+  "transferScreenMessageHint": "Enter a message for the recipient",
+  "addBankPageLoadBanksError": "Failed to load bank list: {error}",
+  "@addBankPageLoadBanksError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "addBankPageSelectBankRequired": "Please select a bank",
+  "addBankPageAddSuccess": "Bank account added successfully!",
+  "addBankPageAddError": "Unable to add bank account. Please try again.",
+  "addBankPageTitle": "Add bank account",
+  "addBankPageSubtitle": "Please enter your bank account information accurately",
+  "addBankPageBankNameLabel": "Bank name",
+  "addBankPageLoadingBanks": "Loading bank list...",
+  "addBankPageAccountNameLabel": "Account holder name",
+  "addBankPageAccountNameHint": "Enter account holder name",
+  "addBankPageAccountNameRequired": "Please enter the account holder name",
+  "addBankPageAccountNumberHint": "Enter account number",
+  "addBankPageAccountNumberRequired": "Please enter the account number",
+  "addBankPageAccountNumberMinLength": "Account number must be at least 6 characters",
+  "addBankPageWarningText": "Please double-check the information before adding. Incorrect information may cause payment difficulties.",
+  "changePasswordPageTitle": "Change Password",
+  "changePasswordPageSubtitle": "Enter your current password and a new password to change it.",
+  "changePasswordPageChangeSuccess": "Password changed successfully!",
+  "changePasswordPageChangeFailed": "Failed to change password.",
+  "changePasswordPageConnectionError": "Connection error. Please try again.",
+  "changePasswordPageCurrentPasswordLabel": "Current password",
+  "changePasswordPageCurrentPasswordHint": "Enter current password",
+  "changePasswordPageCurrentPasswordRequired": "Please enter your current password",
+  "changePasswordPagePasswordMinLength": "Password must be at least 6 characters",
+  "changePasswordPageNewPasswordLabel": "New password",
+  "changePasswordPageNewPasswordHint": "Enter new password",
+  "changePasswordPageNewPasswordRequired": "Please enter a new password",
+  "changePasswordPageConfirmPasswordLabel": "Confirm new password",
+  "changePasswordPageConfirmPasswordHint": "Re-enter new password",
+  "changePasswordPageConfirmPasswordRequired": "Please confirm your new password",
+  "changePasswordPagePasswordMismatch": "Passwords do not match",
+  "assetPageWalletLoadError": "Unable to load wallet information: {error}",
+  "@assetPageWalletLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "assetPageTransactionHistoryLoadError": "Unable to load transaction history: {error}",
+  "@assetPageTransactionHistoryLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "assetPageTypePurchase": "Purchase",
+  "assetPageTypeTopup": "Top-up",
+  "assetPageTypeTransferIn": "Transfer in",
+  "assetPageTypeTransferOut": "Transfer out",
+  "assetPageTypeCommission": "Commission",
+  "assetPageTypeFee": "Fee",
+  "assetPageTypeRefund": "Refund",
+  "createSellOrderTabNoSellOrders": "You don't have any sell orders yet",
+  "createSellOrderTabServiceDaysLeft": "{service}: {days} days",
+  "@createSellOrderTabServiceDaysLeft": {
+    "placeholders": {
+      "service": {
+        "type": "Object"
+      },
+      "days": {
+        "type": "Object"
+      }
+    }
+  },
+  "createSellOrderTabStatusWaitingForConfirmation": "Waiting for you to confirm the payment",
+  "orderSuccessPageStatusPendingConfirm": "Awaiting payment confirmation",
+  "orderSuccessPageDeliveryBadge": "Delivery: {status}",
+  "@orderSuccessPageDeliveryBadge": {
+    "placeholders": {
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "orderSuccessPageFeeCareLabel": "Care fee",
+  "orderSuccessPageFeeCareVatLabel": "Care VAT",
+  "orderSuccessPageFeeProtectionLabel": "Plant protection fee",
+  "orderSuccessPageFeeProtectionVatLabel": "Protection VAT",
+  "orderSuccessPagePickupAtFarm": "Pick up directly at the farm",
+  "orderSuccessPageUnitPrice": "Unit price: {price} VND",
+  "@orderSuccessPageUnitPrice": {
+    "placeholders": {
+      "price": {
+        "type": "Object"
+      }
+    }
+  },
+  "changePwPageVerifyOtpTitle": "OTP Verification",
+  "changePwPageOtpSentDescription": "An OTP code has been sent to your email. Please enter the code to continue.",
+  "changePwPageResendCode": "Didn't receive the code? Resend code",
+  "changePwPageNewPasswordLabel": "New password *",
+  "changePwPageNewPasswordHint": "New password",
+  "changePwPageEnterNewPassword": "Please enter a new password",
+  "changePwPageConfirmPasswordLabel": "Confirm password *",
+  "changePwPageConfirmPasswordHint": "Confirm password",
+  "changePwPageConfirmPasswordRequired": "Please confirm your password",
+  "changePwPagePasswordsDoNotMatch": "Passwords do not match",
+  "changePwPageChangePasswordButton": "Change Password",
+  "cartItemWidgetBadgeProduct": "Product",
+  "cartItemWidgetBadgePlant": "Plant",
+  "cartItemWidgetAge": "Age: {age} years",
+  "@cartItemWidgetAge": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "cartItemWidgetCareFee": "Care {years} years: {price}đ",
+  "@cartItemWidgetCareFee": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      },
+      "price": {
+        "type": "Object"
+      }
+    }
+  },
+  "cartItemWidgetCareFeeNotSelected": "Care: Not selected",
+  "cartItemWidgetInsuranceFee": "Plant protection {years} years: {price}đ",
+  "@cartItemWidgetInsuranceFee": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      },
+      "price": {
+        "type": "Object"
+      }
+    }
+  },
+  "cartItemWidgetInsuranceFeeNotSelected": "Plant protection: Not selected",
+  "cartItemWidgetEditFee": "Edit fees",
+  "cartItemWidgetNoFees": "No care or plant protection fees",
+  "cartItemWidgetCampaignDiscount": "Free plant promotion: -{amount}đ",
+  "@cartItemWidgetCampaignDiscount": {
+    "placeholders": {
+      "amount": {
+        "type": "Object"
+      }
+    }
+  },
+  "preOrderPageVatProductPlant": "Product/plant VAT:",
+  "readOnlyFieldsRoleAdmin": "Administrator",
+  "readOnlyFieldsRoleUser": "User",
+  "readOnlyFieldsRoleModerator": "Moderator",
+  "readOnlyFieldsRoleUnknown": "Not specified",
+  "readOnlyFieldsInvalidDate": "Invalid",
+  "notificationsPageLoadFailed": "Failed to load notifications: {error}",
+  "@notificationsPageLoadFailed": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "notificationsPageDetailFrom": "From",
+  "notificationsPageDetailTo": "To",
+  "notificationsPageDetailProduct": "Product/Tree",
+  "notificationsPageDetailOrder": "Order",
+  "notificationsPageDetailPromotion": "Promotion",
+  "notificationsPageDetailTransaction": "Transaction",
+  "notificationsPageDetailValue": "Value",
+  "notificationsPageYesterday": "Yesterday",
+  "buyOrdersTabPriceQuantityInfo": "Price: {price} • Qty: {quantity}",
+  "@buyOrdersTabPriceQuantityInfo": {
+    "placeholders": {
+      "price": {
+        "type": "Object"
+      },
+      "quantity": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantPreOrderPageFeeCareLabel": "Care fee",
+  "plantPreOrderPageFeeCareVatLabel": "Care VAT",
+  "plantPreOrderPageFeeProtectionLabel": "Tree protection fee",
+  "plantPreOrderPageFeeProtectionVatLabel": "Protection VAT",
+  "plantPreOrderPageFeeYearsPrice": "{years} years - {price} VND",
+  "@plantPreOrderPageFeeYearsPrice": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      },
+      "price": {
+        "type": "Object"
+      }
+    }
+  },
+  "profileHeaderNoName": "No name yet",
+  "profileHeaderLevel": "Level {level}",
+  "@profileHeaderLevel": {
+    "placeholders": {
+      "level": {
+        "type": "Object"
+      }
+    }
+  },
+  "profileHeaderNextRankWithLevel": "{name} (Level {level})",
+  "@profileHeaderNextRankWithLevel": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "level": {
+        "type": "Object"
+      }
+    }
+  },
+  "profileHeaderNextRankFallback": "next",
+  "profileHeaderRankProgressTitle": "Progress to rank {rank}",
+  "@profileHeaderRankProgressTitle": {
+    "placeholders": {
+      "rank": {
+        "type": "Object"
+      }
+    }
+  },
+  "profileHeaderF1Conditions": "F1 requirements",
+  "profileHeaderF1Requirement": "{count} F1 at level {level}",
+  "@profileHeaderF1Requirement": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "level": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantDetailScreenRenewalWindowNotice": "Renewal is only allowed within 2 months before expiration. You can renew from {date}.",
+  "@plantDetailScreenRenewalWindowNotice": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantAgeListScreenLoadError": "Failed to load age list: {error}",
+  "@plantAgeListScreenLoadError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantAgeListScreenHeader": "Plants by age",
+  "plantAgeListScreenAgeCardTitle": "{age}-year-old plants",
+  "@plantAgeListScreenAgeCardTitle": {
+    "placeholders": {
+      "age": {
+        "type": "Object"
+      }
+    }
+  },
+  "conversationItemAttachmentSent": "Sent an attachment",
+  "conversationItemYesterday": "Yesterday",
+  "farmIntroSectionLoadError": "Unable to load information. Please try again later.",
+  "farmIntroSectionIntroFallback": "With over 15 years of experience in cultivating and preserving rare plant varieties, IweFarm proudly provides high-quality fruit trees from the Sam Ngoc Linh mountain region.",
+  "farmIntroSectionStatYearsExperience": "Years of experience",
+  "farmIntroSectionStatGardens": "Gardens",
+  "farmIntroSectionStatHappyCustomers": "Happy customers",
+  "farmIntroSectionStatRareVarieties": "Rare plant varieties",
+  "forgotPwPageTitle": "Forgot Password",
+  "forgotPwPageDescription": "Please enter your registered email address so we can send you password recovery instructions.",
+  "forgotPwPageEmailHint": "Enter your email",
+  "forgotPwPageSendButton": "Send Request",
+  "forgotPwPageEmailRequired": "Please enter your email!",
+  "forgotPwPageGenericError": "An error occurred: {error}",
+  "@forgotPwPageGenericError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinDialogHidePin": "Hide PIN",
+  "pinDialogShowPin": "Show PIN",
+  "tradingShellPageFloor": "Floor",
+  "tradingShellPagePurchased": "Purchased",
+  "tradingShellPagePlaceBuyOrder": "Buy request",
+  "contactInfoSectionTitle": "Contact Information",
+  "contactInfoSectionPhoneTitle": "Phone",
+  "contactInfoSectionCopiedSnackBar": "Copied: {copyText}",
+  "@contactInfoSectionCopiedSnackBar": {
+    "placeholders": {
+      "copyText": {
+        "type": "Object"
+      }
+    }
+  },
+  "authPageWelcome": "Welcome to {appName}!",
+  "@authPageWelcome": {
+    "placeholders": {
+      "appName": {
+        "type": "Object"
+      }
+    }
+  },
+  "authPageSubtitle": "Experience modern agriculture\nat your fingertips.",
+  "authPageContinueAsGuest": "Continue without signing in",
+  "termsOfUsagePageNoContent": "No content available",
+  "policyPageNoContent": "No content",
+  "profilePageTitle": "Profile",
+  "personalInfoPageUpdateFailedStatus": "Update failed: {statusCode}",
+  "@personalInfoPageUpdateFailedStatus": {
+    "placeholders": {
+      "statusCode": {
+        "type": "Object"
+      }
+    }
+  },
+  "plantTransferHistoryScreenGardenPlant": "Garden plant",
+  "plantTransferHistoryScreenSuccess": "Success",
+  "qrPaymentDialogPaymentNote": "Please transfer the exact amount and content within the day. The order will be confirmed automatically by the system or await admin confirmation after the transfer.",
+  "feeSelectionWidgetCarePackageTitle": "Choose a care package",
+  "feeSelectionWidgetProtectionPackageTitle": "Choose a tree protection package",
+  "feeSelectionWidgetYearsCare": "{years} years of care",
+  "@feeSelectionWidgetYearsCare": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      }
+    }
+  },
+  "feeSelectionWidgetYearsProtection": "{years} years of tree protection",
+  "@feeSelectionWidgetYearsProtection": {
+    "placeholders": {
+      "years": {
+        "type": "Object"
+      }
+    }
+  },
+  "splashScreenTagline": "Real Trees - Real Value",
+  "downlineUsersPageLoading": "Loading data...",
+  "otpVerifyPageTitle": "OTP Verification",
+  "otpVerifyPageSentToEmail": "An OTP code has been sent to your email. Please enter the code to continue.",
+  "otpVerifyPageResendPrompt": "Didn't receive the code? Resend code",
+  "otpVerifyPageResendCooldown": "Resend code in {seconds}s",
+  "@otpVerifyPageResendCooldown": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "typingIndicatorTyping": "typing...",
+  "processedProductCartItemWidgetInStock": "In stock: {count}",
+  "@processedProductCartItemWidgetInStock": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "emptyCartWidgetTitle": "Your cart is empty",
+  "emptyCartWidgetSubtitle": "Add products to start shopping",
+  "emptyCartWidgetContinueShopping": "Continue shopping",
+  "cartSummaryWidgetTotalLabel": "Total product price",
+  "cartSummaryWidgetCheckoutButton": "Place order",
+  "forceUpdateGateCurrentVersion": "Current version: {version} ({build})",
+  "@forceUpdateGateCurrentVersion": {
+    "placeholders": {
+      "version": {
+        "type": "Object"
+      },
+      "build": {
+        "type": "Object"
+      }
+    }
+  },
+  "forceUpdateGateUpdateNow": "Update now",
+  "forceUpdateGateOpenWebVersion": "Open Web version",
+  "customTextFieldFieldRequired": "{label} must not be empty",
+  "@customTextFieldFieldRequired": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "pinPageCreatePinMainButton": "Create PIN",
+  "loginPageEmailTab": "Email",
+  "createSellOrderTabFilterAll": "All",
+  "createSellOrderTabFilterActive": "On sale",
+  "createSellOrderTabFilterCompleted": "Completed",
+  "createSellOrderTabFilterBankingTransfering": "Bank transferring",
+  "createSellOrderTabFilterWaitingConfirmation": "Waiting for confirmation",
+  "createSellOrderTabFilterCancelled": "Cancelled",
+  "inviteFriendsPageShareGuideDefault": "Scan the QR code below to connect with friends",
+  "buyAreaTitle": "Buy by bed / garden",
+  "buyAreaDesc": "Buy every available tree in a bed or a whole garden. Price equals the sum of each tree's retail price (by day age + care & protection fees).",
+  "buyAreaSelectGarden": "Select garden",
+  "buyAreaSelectGardenHint": "— Select a garden —",
+  "buyAreaScope": "Purchase scope",
+  "buyAreaWholeGarden": "Whole garden",
+  "buyAreaBed": "Bed",
+  "buyAreaPreviewFailed": "Could not price this area",
+  "buyAreaTreeCount": "Trees",
+  "buyAreaSubtotal": "Subtotal",
+  "buyAreaTotal": "Total",
+  "buyAreaWillSplit": "Total exceeds 500M — it will be split into {count} payment orders, each with its own QR.",
+  "@buyAreaWillSplit": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "buyAreaTimeoutNote": "Unpaid orders auto-cancel after {minutes} minutes to release the trees.",
+  "@buyAreaTimeoutNote": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "buyAreaTermsRequired": "Please accept the contract terms before ordering",
+  "buyAreaCreateFailed": "Failed to create order. Please try again.",
+  "buyAreaBuyButton": "Buy now — {total} đ",
+  "@buyAreaBuyButton": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "buyAreaCreated": "Created {count} orders, total {total} đ",
+  "@buyAreaCreated": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "buyAreaPayWithin": "Please pay within {minutes} minutes — unpaid orders auto-cancel to release the trees.",
+  "@buyAreaPayWithin": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "buyAreaOrderN": "Order {n}/{total}",
+  "@buyAreaOrderN": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "buyAreaTrees": "trees",
+  "buyAreaPayNow": "Pay now",
+  "buyAreaOpenButton": "Buy by bed / garden",
+  "buyAreaNeedLogin": "Please sign in to view pricing and place an order.",
+  "buyAreaWholeGardenShort": "Whole garden",
+  "buyAreaAgeYears": "{years} yr old ({year})",
+  "@buyAreaAgeYears": {
+    "placeholders": {
+      "years": {
+        "type": "String"
+      },
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "buyAreaPerTree": "đ/tree",
+  "buyAreaPriceNote": "Prices are locked at order time — if some trees were just bought by others, the actual count and total may change slightly.",
+  "buyAreaCreating": "Creating orders...",
+  "buyAreaPayEachNote": "Pay each order in turn — each has its own QR code. Paid orders keep their trees even if the remaining ones expire.",
+  "buyAreaExpired": "Payment window expired — unpaid orders were cancelled to release the trees. You can order again.",
+  "tradingGuideTitle": "User guide",
+  "tradingGuideBuyTitle": "Buy a tree from a listing",
+  "tradingGuideBuyS1": "Browse listings in the first tab — each shows the tree's age, price and payment options.",
+  "tradingGuideBuyS2": "Tap a listing, then pay with iWE FARM Points or bank transfer.",
+  "tradingGuideBuyS3": "Point payment: points are deducted and the tree is transferred to you immediately.",
+  "tradingGuideBuyS4": "Bank transfer: transfer the exact amount and upload the receipt; once the seller confirms receipt, ownership is transferred to you.",
+  "tradingGuideSellTitle": "List your tree for sale",
+  "tradingGuideSellS1": "Open the Sell tab and pick a tree you own.",
+  "tradingGuideSellS2": "The system suggests a Standard resale price = tree price by current age + remaining care & protection fee; adjust it with the % buttons.",
+  "tradingGuideSellS3": "Choose how to receive payment: iWE FARM Points and/or bank transfer (add a bank account first).",
+  "tradingGuideSellS4": "While listed, the tree is locked to prevent double trading; expired listings are removed automatically and the tree is unlocked.",
+  "tradingGuideRequestTitle": "Post a buy request",
+  "tradingGuideRequestS1": "Open the Buy request tab, enter the desired age, quantity, price per tree and payment method, then post.",
+  "tradingGuideRequestS2": "When a seller accepts your request, the trade follows the same buying flow above.",
+  "tradingGuideNotesTitle": "Important notes",
+  "tradingGuideNotesS1": "Check the tree's details (age, garden, care & protection expiry) carefully before buying.",
+  "tradingGuideNotesS2": "Sellers should only confirm \"payment received\" after the money actually arrives.",
+  "tradingGuideNotesS3": "Every trade is recorded: time, price, buyer and seller — transparent and auditable.",
+  "tradingGuideNotesS4": "Need help? Contact iWE FARM support via the Contact page or hotline.",
+  "createSellOrderPageDurationLabel": "Listing duration",
+  "createSellOrderPageDurationDays": "{days} days",
+  "@createSellOrderPageDurationDays": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "createSellOrderPageDurationHelp": "When it expires, the listing is removed automatically and your tree is unlocked.",
+  "createSellOrderPageTreeCode": "Tree code",
+  "createSellOrderPageDaysLeft": "({days} days left)",
+  "@createSellOrderPageDaysLeft": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "createSellOrderPageLastPaid": "Last fee payment",
+  "createBuyRequestTabFieldPlantType": "Tree type",
+  "createBuyRequestTabPctMarket": "Market price",
+  "createBuyRequestTabMarketRef": "Today's listed price (age price + 1-year care & protection fee): {price} đ",
+  "@createBuyRequestTabMarketRef": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "tradingFloorFilterAge": "Tree age",
+  "tradingFloorFilterPayment": "Payment",
+  "tradingFloorFilterAll": "All",
+  "tradingFloorYears": "years",
+  "tradingFloorPaymentPoint": "Points",
+  "tradingFloorPaymentBanking": "Bank transfer",
+  "tradingFloorSortLabel": "Sort",
+  "tradingFloorSortPriceAsc": "Price low → high",
+  "tradingFloorSortPriceDesc": "Price high → low",
+  "tradingFloorSortNewest": "Newest",
+  "tradingFloorSortDiscount": "Discounted",
+  "tradingFloorGroupSamePrice": "Group same price",
+  "createSellOrderPageTaxTermsAccept": "I confirm that I am responsible for declaring and paying personal income tax (PIT) on the proceeds from selling this tree, as required by law.",
+  "createSellOrderPageTaxTermsNote": "iWE FARM is only a platform connecting buyers and sellers; it does not declare or pay taxes on the seller's behalf.",
+  "createSellOrderPageTaxTermsRequired": "Please accept the PIT terms before listing",
+  "tradeTimelineTitle": "Trade timeline",
+  "tradeTimelineSubtitle": "Every timestamp is stored permanently so both sides can verify.",
+  "tradeTimelineOpen": "Timeline",
+  "tradeTimelineSteps": "Trade steps",
+  "tradeTimelineNotFound": "Could not load the trade timeline",
+  "tradeTimelinePrice": "Matched price",
+  "tradeTimelineMethod": "Payment",
+  "tradeTimelineByPoint": "iWE FARM points",
+  "tradeTimelineByBanking": "Bank transfer",
+  "tradeTimelineMatchType": "Match type",
+  "tradeTimelineAuto": "Automatic",
+  "tradeTimelineManual": "Direct pick",
+  "tradeTimelineBuyer": "Buyer",
+  "tradeTimelineSeller": "Seller",
+  "tradeTimelineTransferContent": "Transfer reference",
+  "tradeTimelineProof": "Transfer receipt",
+  "tradeTimelineReviews": "Ratings",
+  "tradeTimelineNoReviews": "No ratings for this trade yet",
+  "tradeTimelineBuyerRated": "Buyer rated",
+  "tradeTimelineSellerRated": "Seller rated",
+  "tradeTimelinePayWithin": "{minutes} minutes left to transfer",
+  "@tradeTimelinePayWithin": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "tradeTimelineOverdue": "Payment deadline passed",
+  "tradeStatusTrading": "In progress",
+  "tradeStatusCompleted": "Completed",
+  "tradeStatusCancelled": "Cancelled",
+  "reputationNoRating": "No ratings yet",
+  "reputationSuccessRate": "Success rate {rate}%",
+  "@reputationSuccessRate": {
+    "placeholders": {
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "reputationCompletedTrades": "{count} completed trades",
+  "@reputationCompletedTrades": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewRateSeller": "Rate the seller",
+  "reviewRateBuyer": "Rate the buyer",
+  "reviewsViewAll": "View {count} reviews",
+  "@reviewsViewAll": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "reviewsOfUser": "Reviews of {name}",
+  "@reviewsOfUser": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "reviewsSummaryLine": "Average {avg}/5 · {count} reviews · {completed} completed trades",
+  "@reviewsSummaryLine": {
+    "placeholders": {
+      "avg": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      },
+      "completed": {
+        "type": "Object"
+      }
+    }
+  },
+  "reviewsNoneYet": "This user has no reviews yet",
+  "reviewsAsSeller": "As a seller",
+  "reviewsAsBuyer": "As a buyer",
+  "tradeResumePayment": "Continue payment",
+  "sellerRejectProof": "Payment not received",
+  "sellerRejectProofTitle": "Ask the buyer to resend the receipt",
+  "sellerRejectProofHint": "E.g. no funds received, transfer note doesn't match…",
+  "sellerRejectProofReasonRequired": "Please enter a reason",
+  "sellerCancelTrade": "Cancel trade",
+  "sellerCancelTradeTitle": "Cancel the trade and relist the plant",
+  "sellerCancelTradeHint": "Use when the buyer never paid. If they did pay, file a complaint instead.",
+  "reviewCriteriaPayFast": "Paid quickly",
+  "reviewCriteriaPaySlow": "Paid slowly",
+  "reviewCriteriaBrokePromise": "Broke commitments",
+  "reviewCriteriaEasyContact": "Easy to reach",
+  "reviewCriteriaHardContact": "Hard to reach",
+  "reviewCriteriaNoResponse": "No response",
+  "reviewCriteriaConfirmFast": "Confirmed quickly",
+  "reviewCriteriaConfirmSlow": "Confirmed slowly",
+  "reviewCriteriaChangedMind": "Changed mind, refused to sell",
+  "reviewCriteriaNotUnderstand": "Unfamiliar with the flow",
+  "reviewCriteriaGoodSupport": "Helpful",
+  "reviewCriteriaNoCoop": "Uncooperative",
+  "reviewSubtitle": "Your rating helps others choose a trustworthy partner.",
+  "reviewCommentHint": "Comment (optional): attitude, confirmation speed, tree details…",
+  "reviewSubmit": "Submit rating",
+  "reviewSent": "Rating submitted",
+  "reviewAlready": "You already rated this trade",
+  "reviewLevel1": "Very unsatisfied",
+  "reviewLevel2": "Unsatisfied",
+  "reviewLevel3": "Neutral",
+  "reviewLevel4": "Satisfied",
+  "reviewLevel5": "Very satisfied",
+  "complaintsMineTitle": "My complaints",
+  "complaintsEmptyTitle": "You have no complaints",
+  "complaintsEmptyDesc": "If a trade goes wrong you can file a complaint and track the outcome here.",
+  "complaintReason": "Reason",
+  "complaintResult": "Outcome",
+  "complaintWaitingResult": "Waiting for the support team's response",
+  "complaintHistory": "Processing history",
+  "complaintAsBuyer": "You are the buyer",
+  "complaintAsSeller": "You are the seller",
+  "complaintStatusPending": "Pending",
+  "complaintStatusProcessing": "In progress",
+  "complaintStatusResolved": "Resolved",
+  "complaintStatusRejected": "Rejected",
+  "complaintActionCreated": "Complaint received",
+  "complaintActionStatusChanged": "Status updated",
+  "complaintActionNote": "Processing note",
+  "complaintActionResolved": "Outcome: resolved",
+  "complaintActionRejected": "Outcome: rejected",
+  "securitySettingsTitle": "Security settings",
+  "securityBiometricTitle": "Biometric login",
+  "securityBiometricDesc": "When on, opening the app requires Face ID / fingerprint (or your device passcode) to resume your session.",
+  "securityBiometricUnavailable": "This device has no Face ID / fingerprint set up, or does not support it.",
+  "securityBiometricReason": "Authenticate to turn on biometric login",
+  "securityBiometricEnabled": "Biometric login turned on",
+  "securityBiometricDisabled": "Biometric login turned off",
+  "securityBiometricFailed": "Authentication failed, could not turn it on",
+  "securityBiometricUnlock": "Authenticate to continue using iWE FARM",
+  "securityPinTitle": "4-digit PIN",
+  "securityPinDesc": "Used for important transactions: buying/selling trees, transferring points or trees.",
+  "securityPinOn": "On",
+  "securityPinOff": "Off",
+  "securityPinNotSet": "Not set",
+  "securityPinManage": "Manage PIN",
+  "securityResetPinTitle": "Reset PIN with OTP",
+  "securityResetPinDesc": "Receive an OTP on your account phone number to reset your PIN if you forget it.",
+  "securityResetPinButton": "Reset PIN",
+  "securityResetPinBiometricReason": "Authenticate to reset your PIN",
+  "securityResetPinSendFailed": "Could not send the OTP",
+  "securityResetPinOtpLabel": "OTP code",
+  "securityResetPinNewLabel": "New PIN (4 digits)",
+  "securityResetPinConfirmLabel": "Re-enter new PIN",
+  "securityResetPinNeedOtp": "Please enter the OTP",
+  "securityResetPinMismatch": "PIN must be 4 digits and both entries must match",
+  "securityResetPinSuccess": "PIN has been reset",
+  "securityResetPinFailed": "Could not reset the PIN",
+  "commonCancel": "Cancel",
+  "createBuyRequestTabBandHint": "Allowed price range: {min} – {max} đ",
+  "@createBuyRequestTabBandHint": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "createBuyRequestTabLowestAsk": "Lowest asking price for the same age: {price} đ",
+  "@createBuyRequestTabLowestAsk": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "createBuyRequestTabOutOfBand": "Price is outside {min} – {max} đ, so this buy request will be rejected.",
+  "@createBuyRequestTabOutOfBand": {
+    "placeholders": {
+      "min": {},
+      "max": {}
+    }
+  },
+  "createBuyRequestTabMatchModeLabel": "Matching mode",
+  "createBuyRequestTabMatchAuto": "Automatic matching",
+  "createBuyRequestTabMatchAutoHint": "When a matching plant is available we buy it for you right away.",
+  "createBuyRequestTabMatchManual": "I will review myself",
+  "createBuyRequestTabMatchManualHint": "We only notify you when a matching plant appears; you decide."
+}

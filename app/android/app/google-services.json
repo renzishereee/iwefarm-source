@@ -1,0 +1,170 @@
+{
+  "project_info": {
+    "project_number": "945507966234",
+    "project_id": "sam-ngoc",
+    "storage_bucket": "sam-ngoc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945507966234:android:6d10314b8513ce29f5e0a3",
+        "android_client_info": {
+          "package_name": "com.enochtech.samngoclinh"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "945507966234-edtaq5ged21clv9vhugi2v9nm73kn3f9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh",
+            "certificate_hash": "009ef55ec0fca51a41dcac150fd8f823541f48de"
+          }
+        },
+        {
+          "client_id": "945507966234-gtvjtbk59u657qo8cj0lr3q7ifbphitu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh",
+            "certificate_hash": "ddda4b2cc99ce05eda252345621152328ab4764b"
+          }
+        },
+        {
+          "client_id": "945507966234-lu84lpaiojmittlk41b28m1qt9ebaikb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh",
+            "certificate_hash": "4814758817521be0bce93a996f96d8e0b1fd0afe"
+          }
+        },
+        {
+          "client_id": "945507966234-pdbfmg9hgf7o304crd5hmfrkcs9gm841.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh",
+            "certificate_hash": "3b52b076f22184049e53882dab69b4ca562e05d9"
+          }
+        },
+        {
+          "client_id": "945507966234-t6502mpuilobkptllis5gmoeti53p9rl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh",
+            "certificate_hash": "5ba4376ff33437cf64a0831d9870b7fa2263c481"
+          }
+        },
+        {
+          "client_id": "945507966234-4equlr7hsl9dts7a9edie32tjjin4ktn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfMVMNefFmdIauPj36OMqnPKlezh3MO4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "945507966234-4equlr7hsl9dts7a9edie32tjjin4ktn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "945507966234-83mk414adsp5gt2k8ems25ovhkl22kre.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.enochtech.samngoclinh"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945507966234:android:0bf2d4ce6971df27f5e0a3",
+        "android_client_info": {
+          "package_name": "com.enochtech.samngoclinh.android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "945507966234-4qslb8eqfvlh0k446umj0gvkjbhk4rvs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh.android",
+            "certificate_hash": "3b52b076f22184049e53882dab69b4ca562e05d9"
+          }
+        },
+        {
+          "client_id": "945507966234-87s0oaib60dmstocr4ojmlrc7raa8m6q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh.android",
+            "certificate_hash": "e7d63e3000ad42e0d4669aff3a0918783a9d6ded"
+          }
+        },
+        {
+          "client_id": "945507966234-c7lqgia2dnhoo19ug83mfomjasllp5lb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh.android",
+            "certificate_hash": "5ba4376ff33437cf64a0831d9870b7fa2263c481"
+          }
+        },
+        {
+          "client_id": "945507966234-h621eg20dj8sht5mg1cr9ppl7b5hd9sd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh.android",
+            "certificate_hash": "ddda4b2cc99ce05eda252345621152328ab4764b"
+          }
+        },
+        {
+          "client_id": "945507966234-t5at24die1lb3di4oovqaabf0rgf50b4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh.android",
+            "certificate_hash": "4814758817521be0bce93a996f96d8e0b1fd0afe"
+          }
+        },
+        {
+          "client_id": "945507966234-tat72pp3u06a0e4p7cjjfs3d89tplu1s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.enochtech.samngoclinh.android",
+            "certificate_hash": "009ef55ec0fca51a41dcac150fd8f823541f48de"
+          }
+        },
+        {
+          "client_id": "945507966234-4equlr7hsl9dts7a9edie32tjjin4ktn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfMVMNefFmdIauPj36OMqnPKlezh3MO4k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "945507966234-4equlr7hsl9dts7a9edie32tjjin4ktn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "945507966234-83mk414adsp5gt2k8ems25ovhkl22kre.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.enochtech.samngoclinh"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

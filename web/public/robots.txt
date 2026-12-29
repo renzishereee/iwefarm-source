@@ -1,0 +1,25 @@
+# iWE FARM — robots.txt
+User-agent: *
+Allow: /
+
+# Chặn index các khu vực riêng tư / cần đăng nhập / giao dịch (không có giá trị SEO)
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /wallet
+Disallow: /cart
+Disallow: /orders
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-pin
+Disallow: /identity-verification
+Disallow: /banking-management
+Disallow: /api/
+
+# Cho phép rõ các bot social để lấy preview khi share
+User-agent: facebookexternalhit
+Allow: /
+User-agent: Twitterbot
+Allow: /
+
+Sitemap: https://iwefarm.com.vn/sitemap.xml

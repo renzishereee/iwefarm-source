@@ -1,0 +1,6 @@
+node_modules/
+local-db-backups/
+.env
+*.apk
+*.aab
+*.ipa

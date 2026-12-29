@@ -1,0 +1,545 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Author" content="ADMIN">
+  <meta name="LastAuthor" content="Tô Thanh Thương 221A050714">
+  <meta name="CreationTime" content="2026-06-01T04:29:00Z">
+  <meta name="ModificationTime" content="2026-06-01T04:29:00Z">
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    body {max-width: 860px; margin: 0 auto; padding: 24px 18px 48px; box-sizing: border-box; overflow-wrap: anywhere}
+    p.p1 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'}
+    p.p2 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'; min-height: 15.0px}
+    p.p3 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 13.0px 'Times New Roman'}
+    p.p4 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 13.0px 'Times New Roman'; min-height: 16.0px}
+    p.p5 {margin: 0.0px 0.0px 6.0px 0.0px; font: 13.0px 'Times New Roman'; min-height: 16.0px}
+    p.p6 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'; color: #333e48}
+    p.p7 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'; color: #333e48; min-height: 15.0px}
+    p.p8 {margin: 0.0px 0.0px 6.0px 0.0px; font: 12.5px 'Times New Roman'; color: #c00000; min-height: 15.0px}
+    p.p9 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'; color: #c00000}
+    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.5px 'Times New Roman'}
+    p.p11 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'}
+    p.p12 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c00000}
+    p.p13 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; min-height: 15.0px}
+    p.p15 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.5px 'Times New Roman'; color: #c00000}
+    p.p16 {margin: 0.0px 0.0px 6.0px 0.0px; font: 12.5px 'Times New Roman'}
+    p.p17 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'}
+    p.p18 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; min-height: 15.0px}
+    p.p19 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c0504d}
+    p.p20 {margin: 6.0px 0.0px 0.0px 36.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c0504d}
+    p.p21 {margin: 6.0px 0.0px 0.0px 18.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c0504d; min-height: 15.0px}
+    p.p22 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c0504d; min-height: 15.0px}
+    p.p23 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c00000}
+    p.p24 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c00000; min-height: 15.0px}
+    p.p25 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.5px 'Times New Roman'; min-height: 15.0px}
+    p.p26 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'}
+    p.p27 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'; min-height: 15.0px}
+    p.p28 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.5px 'Times New Roman'}
+    p.p29 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'}
+    li.li14 {margin: 0.0px 0.0px 6.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #333e48}
+    li.li16 {margin: 0.0px 0.0px 6.0px 0.0px; font: 12.5px 'Times New Roman'}
+    li.li17 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'}
+    li.li19 {margin: 6.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'; color: #c0504d}
+    li.li29 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: justify; font: 12.5px 'Times New Roman'}
+    span.s1 {color: #333e48}
+    span.s2 {color: #c00000}
+    span.s3 {color: #000000}
+    span.s4 {color: #0000ff}
+    span.s5 {font: 12.5px Times}
+    span.s6 {color: #ee0000}
+    span.s7 {font: 12.0px 'Times New Roman'}
+    span.s8 {color: #c0504d}
+    span.s9 {text-decoration: underline}
+    span.Apple-tab-span {white-space:pre}
+    table.t1 {border-collapse: collapse}
+    td.td1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #bfbfbf #bfbfbf #bfbfbf #bfbfbf; padding: 0.0px 5.0px 0.0px 5.0px}
+    ul.ul1 {list-style-type: disc}
+  </style>
+</head>
+<body>
+<p class="p1"><b>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</b></p>
+<p class="p1"><b>Độc lập – Tự do – Hạnh phúc</b></p>
+<p class="p2"><b></b><br></p>
+<p class="p2"><b></b><br></p>
+<p class="p2"><b></b><br></p>
+<p class="p2"><b></b><br></p>
+<p class="p2"><b></b><br></p>
+<p class="p2"><b></b><br></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p3"><b>HỢP ĐỒNG MUA BÁN VÀ KÝ GỬI, CHĂM SÓC CÂY SÂM NGỌC LINH<span class="Apple-converted-space"> </span></b></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p4"><b></b><br></p>
+<p class="p5"><b></b><br></p>
+<p class="p5"><b></b><br></p>
+<p class="p4"><b></b><br></p>
+<p class="p6"><b>CÔNG TY CỔ PHẦN DƯỢC LIỆU TRÀ LINH<span class="Apple-converted-space"> </span></b></p>
+<p class="p7"><b></b><br></p>
+<p class="p6"><b>VỚI</b></p>
+<p class="p1"><span class="s1"><b>CÔNG TY </b></span><span class="s2">[*]</span><b> HOẶC ÔNG/BÀ </b><span class="s2">[*]</span></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p8"><br></p>
+<p class="p9"><span class="s3"><i>Đà Nẵng,</i></span><span class="s4"><i> </i></span>tháng [*] năm 2026.</p>
+<p class="p10"><span class="s2"></span><i>-<span class="Apple-tab-span">	</span>Căn cứ Bộ luật Dân sự số 91/2015/QH13 ngày 24/11/2015.</i></p>
+<p class="p11"><i>-<span class="Apple-tab-span">	</span>Căn cứ Luật Thương mại số 36/2005/QH11 ngày 14/06/2005 và các văn bản hướng dẫn thi hành;</i></p>
+<p class="p12"><span class="s3"><i>-<span class="Apple-tab-span">	</span></i></span><i>Căn cứ Luật Trồng trọt số 31/2018/QH14 ngày 19 tháng 11 năm 2018 (đã được sửa đổi, bổ sung) và các văn bản hướng dẫn thi hành;</i></p>
+<p class="p12"><i>-<span class="Apple-tab-span">	</span>Căn cứ Luật Thương mại điện tử số 122/2025/QH15 ngày 10 tháng 12 năm 2025 và các văn bản hướng dẫn thi hành;</i></p>
+<p class="p11"><span class="s2"><i>-<span class="Apple-tab-span">	</span></i></span><i>Căn cứ các quy định pháp luật về Quản lý Ngoại hối và Thuế hiện hành;</i></p>
+<p class="p11"><i>-<span class="Apple-tab-span">	</span>Căn cứ vào nhu cầu và năng lực thỏa thuận của các Bên.</i></p>
+<p class="p13"><i></i><br></p>
+<p class="p11">Hôm nay, ngày <span class="s2">[*]<span class="Apple-converted-space">  </span>tháng [*] năm 2026</span>, các bên sau đây đã lập và ký Hợp đồng hợp tác kinh doanh này với những thông tin sau:</p>
+<ul class="ul1">
+  <li class="li14"><span class="s3"><b>BÊN A (BÊN BÁN)</b>: </span><b>CÔNG TY CỔ PHẦN DƯỢC LIỆU TRÀ LINH<span class="Apple-converted-space"> </span></b></li>
+</ul>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Địa chỉ</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p10">Thôn 2, xã Trà Linh, thành phố Đà Nẵng.</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Mã số thuế</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p10">4001248522</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Đại diện theo pháp luật</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p10">Trương Nguyên Tiến Trà</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Chức vụ</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p10">Giám đốc<span class="Apple-converted-space"> </span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Điện thoại</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p11"><i>(Sau đây gọi tắt là Bên A).</i></p>
+<p class="p13"><i></i><br></p>
+<ul class="ul1">
+  <li class="li16"><b>BÊN B (BÊN MUA, KHÁCH HÀNG):<span class="Apple-converted-space">  </span></b><span class="s1"><b>CÔNG TY </b></span><span class="s2">[*]</span><span class="s1"><b><span class="Apple-converted-space">   </span></b></span></li>
+</ul>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Địa chỉ</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Mã số thuế</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Đại diện theo pháp luật</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Chức vụ</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Điện thoại</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p13"><i><span class="Apple-converted-space">         </span></i></p>
+<p class="p11"><i><span class="Apple-converted-space">         </span>Hoặc nếu là cá nhân:<span class="Apple-converted-space"> </span></i></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Ông/ Bà</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p12">Số căn cước<span class="Apple-converted-space"> </span></p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Địa chỉ</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p11">Điện thoại</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p11">:</p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p15">[*]</p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p11"><i>(Sau đây gọi tắt là Bên B).</i></p>
+<p class="p13"><i></i><br></p>
+<p class="p11"><b><i>XÉT RẰNG:<span class="Apple-converted-space"> </span></i></b></p>
+<ul class="ul1">
+  <li class="li17">Bên A là Bên chủ sở hữu/quản lý Vườn Sâm Ngọc Linh tại địa chỉ Thôn 2, xã Trà Linh, thành phố Đà Nẵng thuộc vùng núi Ngọc Linh. Bên A có nhu cầu mua, bán hoặc hợp tác ký gửi hỗ trợ chăm sóc cây Sâm Ngọc Linh sau khi mua bán theo các Điều khoản thỏa thuận Hợp đồng này.<span class="Apple-converted-space"> </span></li>
+  <li class="li17">Bên B là Khách hàng là Bên Mua cây Sâm Ngọc Linh với mong muốn mua, bán hoặc mua, bán và ký gửi lại Vườn Sâm Ngọc Linh nhằm nhờ Bên A hỗ trợ, chăm sóc cây Sâm Ngọc Linh với các chi phí, cách thức theo các Điều khoản thỏa thuận Hợp đồng này.</li>
+</ul>
+<p class="p17"><b>VÌ VẬY</b>,<i> </i>Bên A, Bên B thỏa thuận ký kết Hợp đồng này nhằm đảm bảo cho việc xác lập mua, bán hoặc hợp tác ký gửi hỗ trợ chăm sóc cây Sâm Ngọc Linh sau khi mua, bán với các Điều kiện, Điều khoản sau:<span class="Apple-converted-space"> </span></p>
+<p class="p18"><br></p>
+<ul class="ul1">
+  <li class="li17"><b><i>ĐỊNH NGHĨA TỪ NGỮ</i></b></li>
+</ul>
+<p class="p17">Trừ khi ngữ cảnh yêu cầu khác, các từ ngữ sử dụng trong Hợp đồng này được hiểu như sau:</p>
+<ul class="ul1">
+  <li class="li17"><b>H</b><span class="s5"><b>ợ</b></span><b>p </b><span class="s5"><b>đồ</b></span><b>ng</b>: nghĩa là toàn bộ các điều khoản, điều kiện và các phụ lục đính kèm trong văn bản này và các điều chỉnh, bổ sung khác (nếu có).</li>
+  <li class="li17"><b>Bên (Các bên)</b>: nghĩa là Bên A hoặc (và) Bên B.</li>
+  <li class="li17"><b>Cây Sâm:</b> là Cây Sâm Ngọc Linh một loại nhân sâm quý của Việt Nam, còn gọi là “quốc bảo dược liệu”, phân bố chủ yếu ở vùng núi Ngọc Linh thuộc Kon Tum (cũ) nay là Quảng Ngãi và Quảng Nam (cũ) nay là thành phố Đà Nẵng.<span class="Apple-converted-space"> </span></li>
+  <li class="li17"><b>Vườn Sâm Ngọc Linh: </b>là <b>Cây Sâm Ngọc Linh </b>được trồng tại vườn sâm thuộc sở hữu/quản lý của Bên A tại địa chỉ Thôn 2, xã Trà Linh, thành phố Đà Nẵng thuộc vùng núi Ngọc Linh. Tùy từng thời điểm, Vườn Sâm Ngọc Linh có thể được mở rộng diện tích nhằm đáp ứng nhu cầu mua bán, mua bán, ký gửi, chăm sóc theo Hợp đồng này.</li>
+  <li class="li17"><span class="s6"><b>Ứng dụng iWE FARM</b></span><b> ("App"): </b>Ứng dụng trực tuyến là phần mềm hoạt động thông qua Internet, cho phép người dùng Bên A hoặc (và) Bên B hoặc (và) Bên Đơn vị chủ quản sử dụng trên điện thoại, máy tính hoặc trình duyệt web mà không cần cài đặt phức tạp.<span class="Apple-converted-space"> </span></li>
+  <li class="li17"><b>Hợp đồng mua bán ký kết trên hệ thống App: </b>là Hợp đồng mua bán được ký kết giữa Bên A với Bên B được tạo lập, gửi, ký và lưu trữ bằng phương tiện điện tử thông qua nền tảng <span class="s6"><b>Ứng dụng iWE FARM</b></span><b> ("App") </b>mà Bên B phối hợp với Đơn vị chủ quản đang quản lý.</li>
+  <li class="li17"><span class="s2"><b>Ban quản lý Vườn Sâm Ngọc Linh: </b></span><span class="s7">có nghĩa Ban quản lý do Bên A chỉ định, thành lập<span class="Apple-converted-space">  </span>để quản lý </span><span class="s2">Vườn Sâm Ngọc Linh </span>thuộc sở hữu/quản lý của Bên A tại địa chỉ Thôn 2, xã Trà Linh, thành phố Đà Nẵng.</li>
+  <li class="li19"><b>Độ tuổi Cây Sâm: </b>là độ tuổi Cây Sâm được tính bắt đầu từ khi gieo hạt và trong phạm vi Hợp đồng này độ tuổi Cây Sâm được hiểu như sau:<span class="Apple-converted-space"> </span></li>
+</ul>
+<p class="p20">8.1 Cây Sâm 01 tuổi được tính từ khi gieo hạt đến khi cây ra lá;<span class="Apple-converted-space"> </span></p>
+<p class="p20">8.2 Cây Sâm 02 tuổi được tính từ khi Cây Sâm ra lá đến đủ 12 tháng tính từ khi gieo hạt;</p>
+<p class="p20">8.3 Cây Sâm 03 tuổi được tính từ khi Cây Sâm từ đủ 12 tháng đến 24 tháng tính từ khi gieo hạt;<span class="Apple-converted-space"> </span></p>
+<p class="p20">8.4 Cây Sâm 04 tuổi được tính từ khi Cây Sâm từ đủ 24 tháng đến 36 tháng tính từ khi gieo hạt;<span class="s7"><span class="Apple-converted-space"> </span></span></p>
+<p class="p20">8.5 Cây Sâm 04 tuổi được tính từ khi Cây Sâm từ đủ 36 tháng đến 48 tháng tính từ khi gieo hạt;<span class="Apple-converted-space"> </span></p>
+<p class="p20">8.6 Cây Sâm 05 tuổi được tính từ khi Cây Sâm từ đủ 48 tháng đến 60 tháng tính từ khi gieo hạt.</p>
+<p class="p20">8.6 Cây Sâm 06 tuổi được tính từ khi Cây Sâm từ đủ 60 tháng đến 72 tháng tính từ khi gieo hạt.</p>
+<p class="p20">8.6 Cây Sâm 07 tuổi được tính từ khi Cây Sâm từ đủ 72 tháng đến 84 tháng tính từ khi gieo hạt.</p>
+<p class="p20">8.7 Cây Sâm 08 tuổi được tính từ khi Cây Sâm từ đủ 84 tháng đến 96 tháng tính từ khi gieo hạt.</p>
+<p class="p20">8.8 Cây Sâm từ 09 tuổi trở lên cứ mỗi tuổi được tính + cộng thêm 12 tháng tính từ khi gieo hạt.</p>
+<p class="p21"><br></p>
+<ul class="ul1">
+  <li class="li17"><b><i>PHẦN CÁC ĐIỀU KHOẢN<span class="Apple-converted-space"> </span></i></b></li>
+</ul>
+<p class="p17"><b>ĐIỀU 1. ĐỐI TƯỢNG HỢP ĐỒNG, PHƯƠNG ÁN LỰA CHỌN VÀ QUY ĐỊNH NGUỒN CUNG</b></p>
+<p class="p17"><b>1.1<span class="Apple-tab-span">	</span>Đối tượng hợp đồng:</b></p>
+<p class="p17">Bên A đồng ý bán và Bên B đồng ý mua số lượng Cây Sâm được trồng tại Vườn Sâm Ngọc Linh thuộc sở hữu/quản lý của Bên A tại địa chỉ Thôn 2, xã Trà Linh, thành phố Đà Nẵng thuộc vùng núi Ngọc Linh.</p>
+<p class="p17"><b>1.2<span class="Apple-tab-span">	</span>Số lượng cây sâm mua bán trong giao dịch này:</b> <span class="s2">[*]</span> cây (Bằng chữ: <span class="s2">[* cây])</span>.<span class="Apple-converted-space"> </span></p>
+<p class="p17"><b>1.3<span class="Apple-tab-span">	</span>Quy định theo từng Phương án lựa chọn của Bên B:</b></p>
+<p class="p17">Sau khi hoàn tất giao dịch mua bán, Bên B được áp dụng quyền lợi và nghĩa vụ theo một trong hai phương án sau:</p>
+<p class="p17"><b>1.3.1<span class="Apple-tab-span">	</span>Trường hợp 1: Phương án mua cây Sâm Ngọc Linh mang về tự sử dụng </b><span class="s2"><b>(Phương án xác lập ký kết và thanh lý hợp đồng).</b></span></p>
+<p class="p17">Sau khi Bên B nhận đủ số lượng cây, hóa đơn VAT và xác nhận nghiệm thu thì Hợp đồng mua bán này mặc nhiên được thanh lý. Việc xác lập ký Hợp đồng mua bán và thanh lý Hợp đồng mua bán được thực hiện qua các bước sau:</p>
+<p class="p17">+ Bước 1: Thông qua hệ thống App, Bên B <span class="s2">lựa chọn số lượng, quy chuẩn, năm tuổi… sâm tương ứng giá niêm yết theo nhu cầu để làm cơ sở cho việc xác lập hợp đồng mua bán ký kết trên hệ thống App. T</span>rường hợp Bên B có nhu cầu ký kết hợp đồng truyền thống (hợp đồng giấy) thì Bên A với Bên B xác lập hợp đồng truyền thống.</p>
+<p class="p17">+ Bước 2: Xác lập ký kết Hợp đồng mua bán giữa Bên A với Bên B. Đồng thời thực hiện nghĩa vụ thanh toán toàn bộ tiền mua cây sâm theo <span class="s2">số lượng, quy cách, giá cả đã chọn qu</span>a trên hệ thống App.<span class="Apple-converted-space"> </span></p>
+<p class="p17">+ Bên A bàn giao số lượng cây sâm, hóa đơn giá trị gia tăng (VAT) cho Bên B tại Vườn Sâm Ngọc Linh. Sau khi Bên B nhận đủ số lượng cây sâm, hóa đơn VAT và nghiệm thu thì Hợp đồng mua bán này mặc nhiên được tất toán, thanh lý và chấm dứt.<span class="Apple-converted-space"> </span></p>
+<p class="p17">Trường hợp Bên B có nhu cầu vận chuyển sâm về địa chỉ của mình theo nhu cầu thì Bên B tự chi trả các chi phí đóng gói, vận chuyển và các chi phí liên quan. Bên A được quyền miễn trừ các trách nhiệm liên quan về các hư hỏng, thiệt hại liên quan trong quá trình vận chuyển này.</p>
+<p class="p17"><b>1.3.2<span class="Apple-tab-span">	</span>Trường hợp 2: Phương án mua cây sâm và gửi lại Vườn Sâm Ngọc Linh để chăm sóc (</b><span class="s2"><b>Phương án duy trì hợp đồng theo thỏa thuận):</b></span></p>
+<p class="p17">Phương án này, các Bên thỏa thuận xác lập <b>Hợp đồng mua bán và hỗ trợ chăm sóc cây sâm Ngọc Linh</b> được ký kết giữa Bên A với Bên B. Theo đó, sau khi chọn đủ số lượng cây sâm <span class="s2">theo nhu cầu </span>và nhận được hóa đơn VAT, Bên B có trách nhiệm thanh toán 100% giá trị Hợp đồng và 100% phí dịch vụ chăm sóc hàng năm theo thỏa thuận. Phí dịch vụ chăm sóc hàng năm được thể hiện tại <span class="s8">Phụ lục [*] kèm theo Hợp đồng này.<span class="Apple-converted-space"> </span></span></p>
+<p class="p17">Theo phương án này, cây sâm được tiếp tục nuôi trồng, chăm sóc tại Vườn Sâm Ngọc Linh của Bên A tương ứng với thời gian nuôi trồng, chăm sóc theo thỏa thuận. Quyền sở hữu và thông tin quản lý cây sâm của Bên B sẽ được đồng bộ trực tiếp lên tài khoản App theo quy định tại Điều 2 dưới đây.</p>
+<p class="p18"><br></p>
+<p class="p17"><b>ĐIỀU 2: QUY ĐỊNH VỀ HIỂN THỊ THÔNG TIN VÀ TÍNH NĂNG QUẢN LÝ GIAO DỊCH TRÊN APP</b></p>
+<p class="p19">Đối với trường hợp quy định tại điểm 1.3.2, khoản 1.3, Điều 1 Hợp đồng này về Phương án mua cây sâm và gửi lại Vườn Sâm Ngọc Linh để chăm sóc thì Bên A có trách nhiệm phối<span class="Apple-converted-space">  </span>hợp với Đơn vi quản lý App có trách nhiệm xây dựng cấu trúc phần mềm và hiển thị rõ ràng, minh bạch các thông tin sau trên giao diện tài khoản App bao gồm nhưng không giới hạn các nội dung sau:<span class="Apple-converted-space"> </span></p>
+<p class="p19"><b>2.1<span class="Apple-tab-span">	</span>Thông tin sở hữu và pháp lý:</b></p>
+<p class="p19">Hiển thị chi tiết hóa đơn bán hàng (VAT); mã vạch định danh riêng của từng cây sâm, số lượng cây sâm, độ tuổi, tình trạng sức khỏe hiện tại của cây sâm tại Vườn Sâm Ngọc Linh và số điện thoại hotline của Ban quản lý Vườn Sâm Ngọc Linh.</p>
+<p class="p19"><b>2.2</b><span class="Apple-tab-span">	</span><b>Quy định cung cấp Camera giám sát trực tiếp:</b></p>
+<p class="p19"><i>Trường hợp Bên B mua từ 100 cây sâm trở lên:</i><b><i> </i></b>Giao diện App hiển thị biểu tượng phát sóng camera trực tuyến để Bên B tự truy cập xem hình ảnh thực tế cây sâm của mình.</p>
+<p class="p19"><i>Trường hợp Bên B mua dưới 100 cây sâm: </i>Hệ thống không phân tách mã camera riêng, Bên B quản lý cây qua mã vạch và gọi điện thoại hỗ trợ trực tiếp qua hotline Ban quản lý Vườn Sâm Ngọc Linh.</p>
+<p class="p19"><b>2.3</b><span class="Apple-tab-span">	</span><b>Tính năng hiển thị và minh bạch lịch sử giao dịch:</b></p>
+<p class="p19">Hệ thống App ghi nhận và thể hiện rõ ràng, công khai lịch sử của toàn bộ các giao dịch phát sinh liên quan đến cây sâm bao gồm nhưng không giới hạn: Giao dịch mua bán lần đầu; các giao dịch bán lại, chuyển nhượng lại; giao dịch tặng, cho giữa các tài khoản người dùng trên hệ thống.</p>
+<p class="p19"><b>2.4</b><span class="Apple-tab-span">	</span><b>Nghĩa vụ đồng bộ dữ liệu:</b></p>
+<p class="p19">Khi có bất kỳ giao dịch biến động nào (mua, bán/bán lại, chuyển nhượng lại/ tặng/cho…) thực hiện thành công trên App, hệ thống phải tự động cập nhật và gửi ngay thông tin đầy đủ của Khách hàng mới cho Bên A để Bên A kịp thời lưu trữ thông tin, tiện theo dõi công tác chăm sóc kỹ thuật và quản lý đúng người sở hữu mới.</p>
+<p class="p22"><br></p>
+<p class="p17"><b>ĐIỀU 3: QUY ĐỊNH VỀ THỜI GIAN CHỜ KỸ THUẬT VÀ TIỀN TỆ GIAO DỊCH</b></p>
+<p class="p17">Để bảo đảm tính an toàn bảo mật hệ thống và tuân thủ pháp lý tài chính, các bên thống nhất áp dụng các quy định bắt buộc sau đây trên toàn hệ thống App:</p>
+<p class="p17"><b>3.1<span class="Apple-tab-span">	</span>Quy định về Thời gian chờ (Thời gian chờ xử lý kích hoạt):</b></p>
+<p class="p17">Kể từ thời điểm các bên thực hiện thao tác xác nhận, đăng ký thiết lập giao dịch mua sâm hoặc gia hạn dịch vụ trên App, hệ thống sẽ áp dụng <b><i>Thời gian chờ bắt buộc là 01 (một) ngày (tương đương 24 giờ)</i></b><i>.</i></p>
+<p class="p17">Trong thời gian chờ này, lệnh giao dịch ở trạng thái treo kiểm duyệt kỹ thuật. Sau khi kết thúc thời gian chờ 01 ngày này, hệ thống mới chính thức cho phép chuyển sang bước thanh toán tiền. Khi tiền được thanh toán thành công, hợp đồng mới chính thức phát sinh hiệu lực vận hành.</p>
+<p class="p17"><b>3.2<span class="Apple-tab-span">	</span>Quy định về loại tiền tệ giao dịch hợp pháp (Cam kết sử dụng tiền thật):</b></p>
+<p class="p17">Tất cả các giao dịch phát sinh trong phạm vi Hợp đồng này bắt buộc phải thanh toán bằng tiền Việt Nam Đồng (VND) theo hình thức chuyển khoản vào tài khoản của Bên A. Việc giao dịch, thanh toán bằng ngoại tệ Đô la Mỹ (USD) chỉ được thực hiện theo quy định pháp luật quản lý về Ngoại hối.</p>
+<p class="p17">Các bên cam kết tuyệt đối không sử dụng, không quy đổi và không chấp nhận thanh toán dưới bất kỳ hình thức nào bằng tiền ảo, tiền kỹ thuật số, tiền mã hóa, token tự chế hoặc các loại tài sản số không được Ngân hàng Nhà nước Việt Nam thừa nhận.</p>
+<p class="p18"><br></p>
+<p class="p17"><b>ĐIỀU 4: GIÁ MUA BÁN, PHÍ CHĂM SÓC VÀ PHƯƠNG THỨC THANH TOÁN </b><span class="s2"><b>(ÁP DỤNG CHO PHƯƠNG ÁN KÝ GỬI, CHĂM SÓC).</b></span></p>
+<p class="p17"><b>4.1. <span class="Apple-converted-space">  </span>Giá mua bán cây sâm:</b></p>
+<p class="p17">Tổng gi<span class="s9">á trị mua bán cây sâm, các Bên thỏa thuận là: (số lượng cây sâm </span><span class="s2">[*]</span> x đơn giá mỗi cây sâm) + Thuế giá trị gia tăng (VAT) =<span class="Apple-converted-space">  </span><span class="s2">[*] </span>VNĐ (Bằng chữ: <span class="s2">[*]</span>).</p>
+<p class="p17">Giá trị <span class="s9">mua bán cây sâm không thay đổi trong mọi trường hợp và được Bên B thanh toán 100% ngay sau khi ký Hợp đồng, xác </span>nhận số lượng cây sâm và nhận được hóa đơn VAT từ <span class="s9">Bên A.<span class="Apple-converted-space"> </span></span></p>
+<ul class="ul1">
+  <ul class="ul1">
+    <li class="li17"><b>Phí chăm sóc:</b></li>
+  </ul>
+</ul>
+<p class="p17">Phí chăm sóc được các Bên thỏa thuận và được thanh toán hàng năm (01 năm/lần) thông qua cổng thanh toán trên hệ thống App hoặc chuyển khoản trực tiếp theo tài khoản của Bên A theo hướng dẫn hệ thống sau khi kết thúc thời gian chờ 01 (một) ngày.</p>
+<p class="p17"><b>Phí chăm sóc năm đầu tiên:<span class="Apple-converted-space"> </span></b> Phí chăm sóc năm đầu tiên các bên thỏa thuận là<span class="s9">: (số lượng cây sâm </span><span class="s2">[*]</span> x đơn giá chăm sóc hàng năm mỗi cây sâm) + Thuế giá trị gia tăng (VAT)<span class="Apple-converted-space">  </span>=<span class="Apple-converted-space">  </span><span class="s2">[*] </span>VNĐ (Bằng chữ: <span class="s2">[*]</span>).</p>
+<p class="p17"><b>Cập nhật giá, phí chăm sóc:</b> Từ năm thứ hai trở về sau, mức phí chăm sóc sẽ được Bên A điều chỉnh, cập nhật và thông báo bằng văn bản hoặc thông báo trên App cho Bên B mỗi năm một lần dựa trên biến động chi phí thực tế.</p>
+<p class="p18"><br></p>
+<p class="p17"><b>ĐIỀU 5: QUY ĐỊNH VỀ BẢO HIỂM CÂY SÂM, TRƯỜNG HỢP BẤT KHẢ KHÁNG VÀ HÌNH THỨC BỒI THƯỜNG</b></p>
+<p class="p17"><b>5.1. Sự kiện bất khả kháng</b></p>
+<p class="p17"><i>5.1.1 Khái niệm sự kiện bất khả kháng</i></p>
+<p class="p17">Sự kiện bất khả kháng là các sự kiện xảy ra một cách khách quan, ngoài ý chí và ngoài khả năng kiểm soát hợp lý của Bên A hoặc Bên B, mặc dù bên bị ảnh hưởng đã áp dụng mọi biện pháp cần thiết và khả năng cho phép nhưng vẫn không thể ngăn chặn, khắc phục hoặc hạn chế thiệt hại.</p>
+<p class="p17"><i>5.1.2. Các trường hợp được xem là bất khả kháng</i></p>
+<p class="p17">Bao gồm nhưng không giới hạn các trường hợp sau:</p>
+<p class="p17"><b>a. </b><i>Đối với hoạt động trồng, chăm sóc và bảo quản Sâm Ngọc Linh</i><b>: </b>Thiên tai: bão, lũ lụt, lũ quét, sạt lở đất, mưa đá, động đất, hạn hán, sương giá, cháy rừng, sét đánh hoặc các hiện tượng thời tiết cực đoan khác; Dịch bệnh trên cây trồng, sâu bệnh diện rộng hoặc các tác nhân sinh học ngoài khả năng kiểm soát hợp lý; Ô nhiễm môi trường, thay đổi điều kiện tự nhiên hoặc sinh thái ảnh hưởng nghiêm trọng đến khả năng sinh trưởng của cây sâm; Hỏa hoạn, tai nạn ngoài ý muốn hoặc sự cố bất khả kháng tại khu vực trồng.</p>
+<p class="p17"><b>b. </b><i>Đối với hoạt động công nghệ và vận hành hệ thống: </i>Mất điện diện rộng, gián đoạn mạng internet, sự cố hạ tầng viễn thông hoặc trung tâm dữ liệu; Tấn công mạng, virus, hacker hoặc sự cố kỹ thuật ngoài khả năng kiểm soát hợp lý của Bên A; Lỗi hệ thống từ bên cung cấp dịch vụ thứ ba như máy chủ, cổng thanh toán, dịch vụ lưu trữ hoặc dịch vụ công nghệ liên quan; Sự cố kỹ thuật diện rộng gây gián đoạn hoạt động của nền tảng App.</p>
+<p class="p17"><b>c. </b><i>Các trường hợp khách quan khác: </i>Chiến tranh, khủng bố, bạo loạn, đình công, biểu tình hoặc mất an ninh trật tự; Quyết định của cơ quan nhà nước có thẩm quyền, thay đổi chính sách pháp luật, lệnh cấm hoặc hạn chế ảnh hưởng trực tiếp đến hoạt động hợp tác; Dịch bệnh truyền nhiễm, tình trạng khẩn cấp quốc gia hoặc các sự kiện tương tự; Hành vi phá hoại, xâm nhập trái phép, trộm cắp của bên thứ ba mặc dù đã áp dụng các biện pháp bảo vệ hợp lý; Các sự kiện khách quan khác nằm ngoài khả năng kiểm soát hợp lý của các bên.</p>
+<p class="p17"><i>5.1.3. Trách nhiệm của các bên khi xảy ra sự kiện bất khả kháng: </i>Bên gặp sự kiện bất khả kháng phải thông báo cho bên còn lại trong thời gian sớm nhất kể từ khi xảy ra sự kiện; Chủ động áp dụng các biện pháp cần thiết nhằm hạn chế thiệt hại và khôi phục hoạt động trong khả năng cho phép; Cung cấp tài liệu, hình ảnh, biên bản hoặc các bằng chứng hợp lý liên quan đến sự kiện bất khả kháng nếu bên còn lại yêu cầu; Hai bên sẽ phối hợp trên tinh thần thiện chí để tìm giải pháp khắc phục, điều chỉnh kế hoạch hợp tác hoặc gia hạn thời gian thực hiện nghĩa vụ nếu cần thiết.</p>
+<p class="p17"><i>5.1.4. Miễn trừ trách nhiệm: </i>Bên bị ảnh hưởng bởi sự kiện bất khả kháng sẽ không bị xem là vi phạm hợp đồng đối với các nghĩa vụ không thể thực hiện do ảnh hưởng trực tiếp từ sự kiện bất khả kháng. Các bên được miễn trách nhiệm bồi thường thiệt hại phát sinh từ sự kiện bất khả kháng nếu đã thực hiện đầy đủ nghĩa vụ thông báo và áp dụng các biện pháp hạn chế thiệt hại hợp lý.<b> </b>Việc miễn trừ trách nhiệm chỉ áp dụng trong phạm vi và thời gian bị ảnh hưởng trực tiếp bởi sự kiện bất khả kháng.</p>
+<p class="p17"><i>5.1.5. Trường hợp kéo dài: </i>Nếu sự kiện bất khả kháng kéo dài quá 90 ngày liên tục khiến mục tiêu không thể tiếp tục thực hiện, hai bên sẽ cùng thương lượng phương án tiếp tục, tạm ngưng hoặc chấm dứt hợp đồng trên tinh thần thiện chí và bảo vệ quyền lợi của khách hàng.<b> </b>Trường hợp chấm dứt hợp tác do bất khả kháng, hai bên có trách nhiệm phối hợp xử lý các nghĩa vụ còn tồn đọng và hạn chế tối đa thiệt hại cho khách hàng và hệ thống liên quan.</p>
+<p class="p17"><b>5.2. Trường hợp bắt buộc bồi thường (ngoài sự kiện bất khả kháng):</b></p>
+<p class="p17">Ngoại trừ các trường hợp thuộc sự kiện bất khả kháng, mọi sự hao hụt, mất mát, chết cây hoặc hư hỏng tài sản sâm của Bên A phát sinh do lỗi quản lý, lỗi kỹ thuật chăm sóc, hoặc các rủi ro thông thường khác (như mất trộm, động vật phá hoại...) thuộc phạm vi quản lý của nhà vườn, Bên A có nghĩa vụ bắt buộc phải thực hiện bồi thường thiệt hại cho Bên B.</p>
+<p class="p17"><b>5.3 Quy chuẩn, hình thức bồi thường tài sản (Cam kết đền Củ, không đền Cây):</b></p>
+<p class="p17">Nguyên tắc xuyên suốt đền bù/ bồi thường tài sản trong trường hợp bắt buộc bồi thường (ngoài sự kiện bất khả kháng) đó là đền bù/ bồi thường bằng củ sâm chứ không phải đền bù/ bồi thường bằng cây sâm. Quy chuẩn, hình thức bồi thường tài sản (nếu có) theo phương thức sau:<span class="Apple-converted-space"> </span></p>
+<p class="p17">+<span class="Apple-tab-span">	</span><b>Tuổi cây sâm:</b> Đối với các cây sâm đạt độ tuổi từ 04 (bốn) tuổi đến 08 (tám) tuổi bị thiệt hại thuộc diện bồi thường, Bên A cam kết bồi thường cho Bên B bằng củ sâm thương phẩm thật, hoàn toàn không thực hiện hình thức bồi thường bằng cây giống, cây con hoặc cây xanh chưa hình thành củ.</p>
+<p class="p17">+<span class="Apple-tab-span">	</span><b>Căn cứ định lượng đền bù/ bồi thường:</b> Số lượng và giá trị củ sâm đền bù/ bồi thường sẽ được tính toán chính xác dựa trên mức trọng lượng củ tối thiểu quy định theo Tuổi cây sâm thể hiện tại <span class="s8"><b>khoản 8</b> <b>Phần A về</b> <b>Định nghĩa từ ngữ </b>của Hợp đồng này.</span></p>
+<p class="p17"><b>ĐIỀU 6: QUY ĐỊNH THĂM VƯỜN, THĂM KHÁM QUA APP, XÉT NGHIỆM </b><span class="s8"><b>ADN/DNA </b></span><b>VÀ BỒI THƯỜNG CHẤT LƯỢNG</b></p>
+<p class="p17"><b>6.1. Quy định về việc tham quan Vườn Sâm Ngọc Linh trực tiếp:</b></p>
+<p class="p17">Bên B có quyền trực tiếp hoặc ủy quyền hợp lệ cho cá nhân khác lên Vườn Sâm Ngọc Linh của Bên A để tham quan, kiểm tra phần cây sâm ký gửi, chăm sóc vào bất kỳ khoảng thời gian nào trong năm, không giới hạn số lần. Việc tham quan phải được Bên B thông báo trước <span class="s2">15 (mười<span class="Apple-converted-space">  </span>lăm) </span>ngày tính từ ngày bắt đầu<span class="Apple-converted-space">  </span>tham quan để Bên A thuận tiện công tác hỗ trợ.<span class="Apple-converted-space"> </span></p>
+<p class="p17">Thời gian hỗ trợ tham quan tập trung từ tháng 3 đến tháng 5 Dương lịch hàng năm hoặc trong vòng 01 tháng sau khi kết thúc đợt thu hoạch lá và hạt. Mọi chi phí phát sinh liên quan đến việc di chuyển, ăn ở, sinh hoạt… trong quá trình tham quan, Bên B phải tự chịu trách nhiệm chi trả.</p>
+<p class="p17"><b>6.2<span class="Apple-tab-span">	</span>Quy định về việc tham quan Vườn Sâm Ngọc Linh gián tiếp: (Thông qua hệ thống App, điện thoại hoặc nền tảng mạng xã hội khác…)</b></p>
+<p class="p17">Bên B có quyền yêu cầu Bên A phối hợp với Đơn vị quản lý App thăm khám, kiểm tra chi tiết cây sâm từ xa qua cuộc gọi video hoặc hình ảnh trên App. Việc tham quan gián tiếp phải được Bên B thông báo trước <span class="s2">15 (mười<span class="Apple-converted-space">  </span>lăm)</span> ngày tính từ ngày bắt đầu tham quan để Bên A, phối hợp với Đơn vị quản lý App thuận tiện công tác hỗ trợ.</p>
+<p class="p17"><b>6.3<span class="Apple-tab-span">	</span>Quy định về việc thăm khám nhổ cây sâm thực tế (Nghiệm thu củ):</b></p>
+<p class="p17">Để bảo vệ sự sinh trưởng của cây sâm, trường hợp Bên B lên Vườn Sâm Ngọc Linh trực tiếp và yêu cầu nhổ cây sâm lên để kiểm tra thực tế phần củ/rễ, Bên B chỉ được thực hiện tối đa 01 (một) lần/năm.</p>
+<p class="p17"><b>6.4. Kiểm tra xét nghiệm </b><span class="s8"><b>ADN/DNA</b></span><b>:</b></p>
+<p class="p17">Bên B có quyền yêu cầu lấy mẫu lá hoặc rễ cây sâm gửi đi<span class="Apple-converted-space">  </span>tại cơ quan có thẩm quyền và toàn bộ chi phí xét nghiệm do Bên B tự chi trả. <span class="s2">Việc kiểm tra, xét nghiệm </span><span class="s8">ADN/DNA</span><span class="s2"> chỉ được thực hiện tối đa 01 (một) lần/năm.</span></p>
+<p class="p17"><span class="s2"><b>6.5 </b></span><b>Cam kết chất lượng và bồi thường loại sâm:</b></p>
+<p class="p17">Trường hợp kết quả kiểm tra <span class="s8">ADN/DNA<b> </b></span>kết luận mẫu thử không phải là Sâm Ngọc Linh, Bên A có trách nhiệm bồi thường gấp 03 (ba) lần toàn bộ số tiền mua số lượng cây sâm vi phạm đó dựa trên giá trị gốc Bên B đã chi trả.<span class="Apple-converted-space"> </span></p>
+<p class="p18"><br></p>
+<p class="p17"><b>ĐIỀU 7: QUY ĐỊNH THU HOẠCH LÁ, HẠT HẰNG NĂM (ĐỐI VỚI CÂY TỪ 03 TUỔI TRỞ LÊN)</b></p>
+<p class="p17">Khi cây sâm đạt từ 03 (ba) tuổi trở lên, Bên B chính thức được quyền thu hoạch và sở hữu các sản phẩm phụ của cây sâm bao gồm <b>lá sâm, hạt sâm </b>theo từng mùa vụ thu hoạch hằng năm. Sau khi nhà Vườn Sâm Ngọc Linh tiến hành thu hoạch xong lá và hạt, sản phẩm phải được gửi về cho Bên B theo một trong hai gói cước vận chuyển do Bên B đăng ký:</p>
+<p class="p17"><b>7.1 Yêu cầu gửi hàng theo Gói Tiêu chuẩn:</b></p>
+<p class="p17">Gói Tiêu chẩn áp dụng khi Bên B đồng ý gửi lá và hạt cùng đợt, chung chuyến vận chuyển với toàn bộ các Khách hàng khác có sâm thu hoạch tại Vườn Sâm Ngọc Linh của Bên A. Mức chi phí này sẽ rẻ hơn và được áp dụng dựa theo khung giá của bưu điện cộng do Bên A cân đối.</p>
+<p class="p17"><b>7.2. Yêu cầu gửi hàng theo Gói Đặc biệt (Gói Thương Gia):</b></p>
+<p class="p17">Áp dụng khi Bên B có nhu cầu đóng gói riêng, bảo quản đặc biệt và gửi hỏa tốc độc lập về địa chỉ của mình ngay sau khi thu hoạch. Bên B phải chịu Chi phí đặc biệt (Phí Thương gia) quy định cụ thể tại <span class="s2">Phụ lục 02 đính kèm Hợp đồng này.</span></p>
+<p class="p17"><b>7.3. Quy định về việc mua bán lại hạt sâm:</b></p>
+<p class="p17">Đối với lượng hạt sâm thu hoạch hằng năm, nếu Bên B không có nhu cầu nhận về để sử dụng, Bên B có quyền yêu cầu Bên A bán lẻ hoặc bán lại lượng hạt sâm này trực tiếp cho Bên A và Bên A sẽ mua lại toàn bộ theo giá thu mua. <span class="Apple-converted-space"> </span></p>
+<p class="p17"><b>Giá thu mua</b> được xác định chính xác dựa theo mức giá hiện tại trên Vườn Sâm Ngọc Linh được cập nhật liên tục tại đúng thời điểm diễn ra giao dịch mua bán. Đơn vị quản lý App đóng vai trò độc lập, giám sát và xác nhận số lượng giao dịch trên App.<span class="Apple-converted-space"> </span></p>
+<p class="p18"><br></p>
+<p class="p17"><b>ĐIỀU 8: QUY ĐỊNH HẾT HẠN, GIA HẠN VÀ NGHĨA VỤ THÔNG BÁO THỜI HẠN CỦA BÊN B</b></p>
+<p class="p17">Việc thu hoạch lá và hạt hằng năm quy định tại Điều 7 không làm chấm dứt hợp đồng. Khi hợp đồng dịch vụ chăm sóc phần tài sản gốc (củ sâm) đến hạn, các bên tuân thủ quy trình xử lý sau:</p>
+<p class="p17"><b>8.1.<span class="Apple-converted-space">  </span>Nghĩa vụ cảnh báo và thông báo của Bên B:</b></p>
+<p class="p17">Bên A, Bên B có trách nhiệm kiểm soát thời gian trên hệ thống App và có nghĩa vụ chủ động thông báo cho nhau trước 45 (bốn mươi lăm) ngày kể từ ngày hết hạn để chuẩn bị thủ tục gia hạn hợp đồng. Đồng thời, các Bên có nghĩa vụ liên tục cập nhật trạng thái, báo cáo mốc thời gian hết hạn gia hạn cụ thể để kịp thời phối hợp, xử lý.</p>
+<p class="p17"><b>8.2<span class="Apple-tab-span">	</span>Thủ tục gia hạn tiếp tục gửi củ:</b></p>
+<p class="p17">Nếu Bên B có nhu cầu tiếp tục gửi củ sâm lại Vườn Sâm Ngọc Linh để nuôi trồng cho các năm tiếp theo, Bên B phải hoàn tất thanh toán phí dịch vụ chăm sóc năm liền kề tiếp theo đúng thời hạn.<span class="Apple-converted-space"> </span></p>
+<p class="p17">Vào đúng ngày hết hạn nếu chưa thanh toán phí dịch vụ chăm sóc cho năm liền kề tiếp theo, Bên A có quyền ngắt toàn bộ quyền truy cập của Bên B trên hệ thống App. Sau khi đóng phí gia hạn thành công, hệ thống sẽ khôi phục lại toàn bộ dữ liệu lịch sử tài khoản cho Bên B.</p>
+<p class="p17"><b>8.3. Quy định đối với trường hợp không gia hạn, thu hoạch củ (Kết thúc hợp đồng):</b></p>
+<p class="p17">Trường hợp Bên B không gia hạn việc ký gửi, chăm sóc cây sâm mà yêu cầu thu hoạch toàn bộ phần củ sâm gốc mang về tự sử dụng thì Hợp đồng này sẽ chính thức kết thúc và thanh lý.<span class="Apple-converted-space"> </span></p>
+<p class="p17"><b>Thời hạn báo trước:</b> Bên B phải gửi lệnh yêu cầu thu hoạch củ trên App cho Bên A trước ít nhất 15 (mười lăm) ngày để nhà Vườn Sâm Ngọc Linh bố trí người lên núi đào củ sâm, nghiệm thu trọng lượng và đóng gói, vận chuyển.</p>
+<p class="p17"><b>Chính sách phí khi thu hoạch trước thời hạn:</b> Nếu Bên B yêu cầu nhổ củ, kết thúc hợp đồng trước khi thời hạn chăm sóc của năm đó kết thúc, Bên A sẽ không hoàn trả lại bất kỳ phần chi phí chăm sóc sâm dư thừa nào của thời gian còn lại trong năm.</p>
+<p class="p17"><b>8.4. Xử lý sâm trong trường hợp không gia hạn và trong trường hợp mất liên lạc:</b></p>
+<p class="p17">Tính đến ngày hết hạn hợp đồng, nếu Bên B không gia hạn, không có yêu cầu thu hoạch củ hoặc mất liên lạc, hệ thống sẽ treo trạng thái và gia hạn kỹ thuật thêm 15 (mười lăm) ngày tiếp theo. Việc treo trạng thái và gia hạn kỹ thuật này không được 60 (sáu mươi) ngày kể từ ngày thông báo đầu tiên.<span class="Apple-converted-space"> </span></p>
+<p class="p17"><b>8.4.1</b> <b>Xử lý sâm trong trường hợp không gia hạn: </b>Sau 60 (sáu mươi) ngày kể từ ngày thông báo đầu tiên mà B vẫn không gia hạn việc ký gửi, chăm sóc cây sâm thì Bên B xem như từ chối quyền tài sản đối với toàn bộ cây, lá, hạt, củ sâm tại Vườn Sâm Ngọc Linh của Bên A. Trong trường hợp này toàn bộ bộ cây, lá, hạt, củ sâm của Bên B tại Vườn Sâm Ngọc Linh sẽ mặc định chuyển giao vào <span class="s2">Quỹ của địa phương (Xã Trà Linh) quản lý</span>.<span class="Apple-converted-space"> </span></p>
+<p class="p17">Bên B không được quyền khiếu nại, khởi kiện hay tranh chấp gì về sau. Trong trường hợp này, Bên A được miễn trừ hoàn toàn trách nhiệm bồi thường/đền bù liên quan đến việc Bên B từ chối quyền tài sản này.</p>
+<p class="p17"><b>8.4.2</b> <b>Xử lý sâm trong trường mất liên lạc: </b>Sau 60 (sáu mươi) ngày kể từ ngày thông báo đầu tiên mà B không liên lạc với Bên A để gia hạn việc ký gửi, chăm sóc cây sâm cho năm liền kề tiếp theo thì Bên B xem như từ chối quyền tài sản đối với toàn bộ cây, lá, hạt, củ sâm tại Vườn Sâm Ngọc Linh của Bên A. Trong trường hợp này toàn bộ bộ cây, lá, hạt, củ sâm của Bên B tại Vườn Sâm Ngọc Linh của Bên A sẽ mặc định chuyển giao vào <span class="s2">Quỹ của địa phương (Xã Trà Linh) quản lý</span>.<span class="Apple-converted-space"> </span></p>
+<p class="p17">Bên B không được quyền khiếu nại, khởi kiện hay tranh chấp gì về sau. Trong trường hợp này, Bên A và Bên B được miễn trừ hoàn toàn trách nhiệm bồi thường/đền bù liên quan đến việc Bên C từ chối quyền tài sản này.</p>
+<p class="p18"><br></p>
+<p class="p17"><b>ĐIỀU 9: CAM KẾT CÁC BÊN A</b></p>
+<p class="p17"><b><span class="Apple-tab-span">	</span></b>Để bảo đảm tính minh bạch tuyệt đối và an toàn cho toàn bộ mô hình kinh doanh, các Bên đồng ý ký kết các cam kết nghĩa vụ bắt buộc không thể tách rời sau:</p>
+<p class="p17"><b>9.1. Cam kết trách nhiệm của Bên A</b></p>
+<p class="p17"><i>a. Trách nhiệm về chất lượng cây giống</i><b>: </b>Cam kết cây Sâm Ngọc Linh cung cấp cho khách hàng là cây thật, đúng giống và đúng thông tin đã công bố; Đảm bảo cây có tình trạng sinh trưởng phù hợp tại thời điểm bàn giao hoặc cập nhật lên hệ thống; <span class="s6">Chịu trách nhiệm về độ chính xác của các thông tin liên quan đến cây gồm: độ tuổi, mã số, chủng loại, khu vực trồng và tình trạng thực tế.</span></p>
+<p class="p17"><i>b. Trách nhiệm chăm sóc cây cho khách hàng: </i>Thực hiện chăm sóc cây theo đúng quy trình kỹ thuật phù hợp với đặc tính sinh trưởng của Sâm Ngọc Linh; Theo dõi tình trạng sinh trưởng của cây và thực hiện các biện pháp chăm sóc cần thiết nhằm duy trì chất lượng cây; Có trách nhiệm bảo vệ cây trồng khỏi các nguy cơ mất cắp, phá hoại hoặc các tác động bất lợi trong khả năng quản lý hợp lý của Bên B.</p>
+<p class="p17"><i>c. Trách nhiệm minh bạch thông tin: </i>Công khai trung thực thông tin về cây trồng, vùng trồng và tình trạng chăm sóc; Không che giấu thông tin liên quan đến rủi ro, thiệt hại hoặc tình trạng thực tế của cây; Hỗ trợ cung cấp thông tin, hình ảnh, video hoặc hồ sơ liên quan khi khách hàng có nhu cầu kiểm tra thông tin cây trồng.</p>
+<p class="p17"><i>d. Trách nhiệm bảo hành, bồi thường và điều kiện miễn trừ trách nhiệm</i></p>
+<p class="p17">Bên B chịu trách nhiệm bảo hành, bồi thường thiệt hại cho khách hàng trong trường hợp cây bị chết, thất lạc, hư hỏng hoặc suy giảm giá trị do lỗi quản lý, chăm sóc hoặc vận hành của Bên B, bao gồm nhưng không giới hạn: Sai sót trong chăm sóc kỹ thuật; Quản lý lỏng lẻo dẫn đến mất cây hoặc tráo đổi cây; Cung cấp sai thông tin về cây; Không thực hiện đầy đủ nghĩa vụ bảo vệ và quản lý cây trồng; Hành vi gian dối hoặc vi phạm cam kết hợp đồng.<span class="Apple-converted-space"> </span></p>
+<p class="p17">Bên B được miễn trừ trách nhiệm trong các trường hợp bất khả kháng hoặc rủi ro khách quan ngoài khả năng kiểm soát hợp lý của Bên B như: Thiên tai, bão lũ, sạt lở, lũ quét, hạn hán, động đất; Cháy rừng, hỏa hoạn ngoài ý muốn; Dịch bệnh diện rộng trên cây trồng; Chiến tranh, bạo loạn, thay đổi chính sách pháp luật hoặc quyết định của cơ quan nhà nước; Hành vi phá hoại của bên thứ ba dù đã áp dụng biện pháp bảo vệ hợp lý; Các sự kiện khách quan khác ngoài khả năng kiểm soát của Bên B.</p>
+<p class="p17">Trong trường hợp xảy ra sự kiện bất khả kháng, Bên B có trách nhiệm thông báo kịp thời cho khách hàng và cung cấp tài liệu, hình ảnh hoặc biên bản liên quan để xác minh nguyên nhân thiệt hại.</p>
+<p class="p17"><i>e. Trách nhiệm pháp lý và đạo đức kinh doanh</i>: Cam kết tuân thủ quy định pháp luật trong hoạt động trồng, chăm sóc và phân phối Sâm Ngọc Linh; Không thực hiện hành vi huy động vốn trái phép, quảng bá sai sự thật hoặc đưa thông tin gây hiểu nhầm cho khách hang; Cam kết kinh doanh trên tinh thần minh bạch, trung thực và bảo vệ quyền lợi người tiêu dung; Phối hợp cùng Bên B nâng cao uy tín ngành Sâm Ngọc Linh, hạn chế hàng giả, hàng kém chất lượng và các hành vi ảnh hưởng tiêu cực đến thị trường.</p>
+<p class="p17"><b>9.2. Cam kết trách nhiệm của Bên B</b></p>
+<p class="p17">-<span class="Apple-tab-span">	</span>Cam kết thực hiện thanh toán đầy đủ, đúng hạn toàn bộ chi phí mua cây, phí dịch vụ chăm sóc hằng năm hoặc các chi phí vận chuyển phát sinh theo đúng quy trình và thời hạn của hợp đồng.</p>
+<p class="p17">-<span class="Apple-tab-span">	</span>Cam kết cung cấp đầy đủ, chính xác thông tin cá nhân bao gồm: Họ tên, số định danh (CCCD/MST), số điện thoại liên lạc thường dùng và bắt buộc phải cập nhật/báo cáo ngay địa chỉ email chính xác lên hệ thống App khi có thay đổi để Bên A và Bên B tiện liên hệ, thông báo thông tin và kịp thời xử lý thủ tục chuyển gửi hàng hóa đúng quy định.</p>
+<p class="p23"><span class="s3">-<span class="Apple-tab-span">	</span></span>Cam kết thực hiện đúng và chịu trách nhiệm về những cam kết về việc xử lý sâm trong trường hợp không gia hạn và trong trường hợp mất liên lạc thể hiện tại khoản 8.4, Điều 8 Hợp đồng này.</p>
+<p class="p24"><br></p>
+<p class="p17"><b>ĐIỀU 10: CHUYỂN NHƯỢNG, BÁN LẠI, TẶNG CHO <span class="Apple-converted-space"> </span></b></p>
+<p class="p17">Trường hợp Bên B có nhu cầu chuyển nhượng, bán lại hoặc tặng, cho cây sâm đang ký gửi, chăm sóc tại Vườn Sâm Ngọc Linh của Bên A cho Khách hàng mới thì phải thực hiện trực tiếp trên nền tảng App. Viêc chuyển nhượng, bán lại hoặc tặng, cho cây sâm các Bên bắt buộc phải tuân thủ các điều kiện nghiêm ngặt sau:</p>
+<p class="p17"><b>10.1. Điều kiện về thao tác và cập nhật dữ liệu sở hữu:</b></p>
+<p class="p17">Khi phát sinh giao dịch chuyển nhượng, bán lại hoặc tặng, cho Bên B và Khách hàng mua lại/ nhận tặng cho phải thực hiện thao tác xác nhận chuyển nhượng thông tin trên App. Bên B và Khách hàng mua lại/ nhận tặng cho có trách nhiệm kiểm tra, tiến hành thay đổi toàn bộ thông tin người sở hữu, cập nhật lại mã vạch định danh và chuyển quyền quản lý tài khoản cây sâm đó sang cho Khách hàng mua lại/ nhận tặng cho mới trên App.</p>
+<p class="p17"><b>10.2. Điều kiện về khống chế biên độ giá bán chuyển nhượng (chống phá giá):</b></p>
+<p class="p17">Để bảo vệ tính ổn định của thị trường, mức giá mua bán, chuyển nhượng cây sâm giữa Bên B và Khách hàng mua lại tuyệt đối không được vượt quá hoặc thấp quá 10% (Mười phần trăm) so với mức giá niêm yết hiện tại của cây sâm cùng độ tuổi hiển thị trên hệ thống tại chính thời điểm diễn ra giao dịch bán hàng.</p>
+<p class="p17"><b>10.3. Điều kiện về nghĩa vụ thuế:</b></p>
+<p class="p23">Đối với giao dịch bán lại phát sinh lợi nhuận, <span class="s3">Bên B và Khách hàng mua lại/ nhận tặng cho</span> phải có nghĩa vụ tự chịu trách nhiệm thực hiện kê khai và quyết toán Thuế thu nhập cá nhân (TNCN) theo quy định pháp luật. Trong trường hợp này, Bên A không chịu trách nhiệm liên đới.</p>
+<p class="p24"><br></p>
+<p class="p17"><b>ĐIỀU 11: ĐIỀU KHOẢN CHUNG</b></p>
+<p class="p17">11.1<b><span class="Apple-tab-span">	</span></b>Hợp đồng có hiệu lực kể từ ngày ký (hoặc xác thực điện tử trên App) và chấm dứt khi hoàn thành nghĩa vụ hoặc theo quy định tại Điều 8 Hợp đồng này.</p>
+<p class="p17">11.2<span class="Apple-tab-span">	</span>Hợp đồng này được điều chỉnh và được diễn dịch theo các luật của nước Cộng hoà xã hội chủ nghĩa Việt Nam. Các bên cam kết thực thi những điều khoản của Hợp đồng này. Các tranh chấp, nếu có, sẽ được giải quyết thông qua thương lượng thỏa thuận giữa các bên. Mọi tranh chấp nếu không thương lượng được sẽ đưa ra Tòa án nhân dân có thẩm quyền tại Thành phố Đà Nẵng để giải quyết.</p>
+<p class="p17">11.3 <span class="Apple-converted-space">  </span>Phụ lục 01 (Quy chuẩn độ tuổi, trọng lượng củ đền bù) và Phụ lục 02 (Biểu phí chi phí đặc biệt gửi hàng Thương gia) là bộ phận không thể tách rời của Hợp đồng này. Mọi sửa đổi, bổ sung đối với bất kỳ điều kiện và điều khoản của Hợp đồng, Phụ lục phải được đồng ý bằng văn văn bản của Các Bên và đính kèm như Phụ lục của Hợp đồng này.</p>
+<p class="p17">11.4<span class="Apple-tab-span">	</span>Hợp đồng được lập thành 03 bản có giá trị pháp lý như nhau, Bên A giữ 02 bản, Bên B giữ 01 bản (hoặc được lưu trữ dưới dạng chứng từ điện tử có giá trị pháp lý tương đương theo quy định) và có hiệu lực kể từ ngày ký tên/ xác thực điện tử.</p>
+<p class="p17">Dưới sự chứng kiến dưới đây, các bên ký kết Hợp đồng này theo ngày được ghi đầu tiên phía trên.</p>
+<p class="p25"><br></p>
+<p class="p10"><b>ĐẠI DIỆN CÁC BÊN KÝ TÊN / XÁC THỰC ĐIỆN TỬ</b></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p26"><b>ĐẠI DIỆN BÊN A</b></p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p26"><b>ĐẠI DIỆN BÊN B</b></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p26"><i>\</i></p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p27"><i></i><br></p>
+        <p class="p27"><i></i><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p25"><i></i><br></p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p25"><i></i><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p25"><i></i><br></p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p25"><i></i><br></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p27"><i></i><br></p>
+        <p class="p27"><i></i><br></p>
+      </td>
+      <td valign="middle" class="td1">
+        <p class="p25"><i></i><br></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p25"><i></i><br></p>
+<p class="p10"></p>
+<p class="p25"><br></p>
+<p class="p28"><b>PHỤ LỤC 01:</b></p>
+<p class="p28"><b>QUY CHUẨN ĐỘ TUỔI, HÌNH THỨC VÀ TRỌNG LƯỢNG CỦ SÂM NGỌC LINH LÀM CĂN CỨ KIỂM TRA VÀ ĐỀN BÙ</b></p>
+<p class="p28"><i>(Áp dụng theo quy định tại Điều 5 và Điều 9 của Hợp đồng)</i></p>
+<p class="p17">Bên B có quyền căn cứ vào các quy chuẩn hình thức và trọng lượng cam kết dưới đây để kiểm tra chất lượng sâm của Bên A trước khi xuất bán và làm căn cứ yêu cầu Bên A bồi thường bằng củ sâm thật cho Khách hàng (Bên C) khi có rủi ro mất mát, hao hụt xảy ra do lỗi nhà vườn:</p>
+<ul class="ul1">
+  <li class="li16"><b>Cây sâm 1 Tuổi:</b> Cây phải đạt quy chuẩn hình thức đúng như giá niêm yết, đảm bảo có đủ từ 01 lá kết trở lên, tình trạng sức khỏe tốt và hoàn toàn không bị sâu bệnh trước khi xuất bán. Trọng lượng củ làm căn cứ đền bù sẽ áp dụng theo thỏa thuận thực tế của các bên.</li>
+  <li class="li16"><b>Cây sâm 2 Tuổi:</b> Cây phải có đủ 02 mắt sâm (hoặc gồm 01 mắt sâm cũ và 01 cây sâm con đang phát triển), bộ lá xanh tốt, khỏe mạnh và đúng giá niêm yết hệ thống. Trọng lượng củ làm căn cứ đền bù sẽ áp dụng theo thỏa thuận thực tế của các bên.</li>
+  <li class="li16"><b>Cây sâm 3 Tuổi:</b> Phần củ sâm phải hình thành rõ rệt, chuẩn chủng giống Sâm Ngọc Linh, cấu trúc cây đạt đủ 02 mắt sâm trở lên kèm theo 01 cây xanh phát triển tốt. Trọng lượng củ làm căn cứ đền bù sẽ áp dụng theo thỏa thuận thực tế của các bên.</li>
+  <li class="li16"><b>Cây sâm 4 Tuổi:</b> Cây sâm đạt đúng độ tuổi năm thứ 4 trên nhật ký App. Trọng lượng củ tối thiểu làm căn cứ đền bù bắt buộc phải đạt <b>Từ 22 gam trở lên</b>.</li>
+  <li class="li16"><b>Cây sâm 5 Tuổi:</b> Cây sâm đạt đúng độ tuổi năm thứ 5 trên nhật ký App. Trọng lượng củ tối thiểu làm căn cứ đền bù bắt buộc phải đạt <b>Từ 30 gam trở lên</b>.</li>
+  <li class="li16"><b>Cây sâm 6 Tuổi:</b> Cây sâm đạt đúng độ tuổi năm thứ 6 trên nhật ký App. Trọng lượng củ tối thiểu làm căn cứ đền bù bắt buộc phải đạt <b>Từ 53 gam trở lên</b>.</li>
+  <li class="li16"><b>Cây sâm 7 Tuổi:</b> Cây sâm đạt đúng độ tuổi năm thứ 7 trên nhật ký App. Trọng lượng củ tối thiểu làm căn cứ đền bù bắt buộc phải đạt <b>Từ 67 gam trở lên</b>.</li>
+  <li class="li16"><b>Cây sâm 8 Tuổi:</b> Cây sâm đạt đúng độ tuổi năm thứ 8 trên nhật ký App. Trọng lượng củ tối thiểu làm căn cứ đền bù bắt buộc phải đạt <b>Từ 79 gam trở lên</b>.</li>
+</ul>
+<p class="p16"></p>
+<p class="p26"><b>PHỤ LỤC 02:<span class="Apple-converted-space"> </span></b></p>
+<p class="p26"><b>BIỂU PHÍ GỬI LÁ VÀ HẠT RIÊNG LẺ THEO YÊU CẦU ĐẶC BIỆT (GÓI THƯƠNG GIA)</b></p>
+<p class="p26"><i>(Áp dụng theo quy định tại Khoản 2, Điều 7 của Hợp đồng)</i></p>
+<p class="p29">Khi Khách hàng (Bên C) không chọn hình thức gửi đồng loạt giá rẻ mà yêu cầu gửi lá và hạt sâm thu hoạch riêng lẻ theo quy trình đóng gói hỏa tốc riêng biệt (Gói Thương gia), Bên C cam kết đồng ý chi trả các chi phí đặc biệt phát sinh kèm theo như sau:</p>
+<ul class="ul1">
+  <li class="li29"><b>Phí nhân công hái và gùi hàng hạ sơn riêng lẻ:</b> …………………….. VNĐ / đợt hái.</li>
+  <li class="li29"><b>Phí đóng gói chuyên dụng bảo quản tươi:</b> …………………….. VNĐ / kiện hàng.</li>
+  <li class="li29"><b>Phí dịch vụ vận chuyển hỏa tốc tận nhà (Chuyển phát nhanh riêng):</b> …………………….. VNĐ / chuyến <i>(Tính theo biểu phí thực tế của đơn vị vận chuyển hỏa tốc tại thời điểm phát sinh).</i></li>
+</ul>
+<p class="p25"><i></i><br></p>
+</body>
+</html>
